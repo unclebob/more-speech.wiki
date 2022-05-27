@@ -37,3 +37,5 @@ Each tab has two lists:
  * :blocked Contains a list of all the ids that you _don't_ want to see in that tab.
  
  At the moment this file is maintained manually.  If you want to follow someone you have to copy their id from the article window and then paste it into that file.  Then restart `more-speech`.  
+
+One day soon I want GUI gestures that will allow you to update the filters and add new tabs.
