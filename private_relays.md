@@ -21,3 +21,5 @@ You don't need this many relays.  Or, you may want more.  I think the format is 
 
  * if `:read` is true then `more-speech` will read events from this relay.  At the moment it requests all events that are less than 10 days old.  
  * if `:write` is true then `more-speech` will write any events you send, and your initial profile upon startup, to that relay.
+
+One day soon I want to automatically update this file with all relays that are recommended by other events.  I also want to update the R/W status using the GUI and then reconnect to those relays with the new status.
