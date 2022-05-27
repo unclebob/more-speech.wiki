@@ -1,6 +1,6 @@
 # Event Agent
 
-The `event-agent` is contained within the [[`ui-context`|architecture]].  I made it an agent because I thought I'd need more thread protection than an `atom` offers.  I'm not so sure I was right.  I've already had to put an `await` in parts of the code to wait for the agent to get resolved.  So it may be best to turn this into an atom at some point.
+The `event-agent` is contained within the [[ui-context|architecture]].  I made it an agent because I thought I'd need more thread protection than an `atom` offers.  I'm not so sure I was right.  I've already had to put an `await` in parts of the code to wait for the agent to get resolved.  So it may be best to turn this into an atom at some point.
 
 The `event-agent` contains:
 
