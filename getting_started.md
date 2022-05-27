@@ -11,3 +11,6 @@ Before you run `more-speech` you need to set a few things up.  There are current
  * [[private/read-event-ids|private_read_event_ids]] Ids of messages you've read.
  * [[private/relays|private_relays]] The nostr relays you read from and write to.
  * [[private/tabs|private_tabs]] The tabs you want, and the filters they employ.
+
+## Running `more-speech`
+Once you have created all the setup files, then you can run `more-speech` with `lein run`.  
