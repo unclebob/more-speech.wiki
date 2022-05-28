@@ -1,6 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
 
- * Need a way to see the debug details of an event.  Right click on event -> show-details??  Something like that. 
  * We need a 'back' button.  So after clicking on citing or root a few times you can go back.  That shouldn't be hard.  `<grin>`
  * Need to show tab filters using nicknames and event abbreviations, probably by right clicking the tab and selecting `info` or something.
  * Open whole thread instead of one folder at a time.  At least an option.
@@ -20,4 +19,8 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * Check the signatures of incoming messages.  This is commented out right now because it is slow.  A better Schnorr library may be necessary.
  * The threading in the header tree needs rethinking.  Probably we want to restrict events to no more than two appearances in the tree.  One at the leaf of the tree (without the folder icon) and if it is a reply, then once in the thread of the root of that reply.   Right now events appear at every level within the reply chain.  (let the reader understand.)
  * Figure out a way to save events long term.  My original thought was to batch events into 24 hour chunks and save them in flat files with file names corresponding to dates.   Figure out how to scroll backwards through those saved events.  
+
+## Done
+ * `28 May 2022` Need a way to see the debug details of an event.  Right click on event -> show-details??  Something like that. 
+
 
