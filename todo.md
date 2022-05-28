@@ -3,6 +3,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * Need a way to see the debug details of an event.  Right click on event -> show-details??  Something like that. 
  * We need a 'back' button.  So after clicking on citing or root a few times you can go back.  That shouldn't be hard.  `<grin>`
  * Need to show tab filters using nicknames and event abbreviations, probably by right clicking the tab and selecting `info` or something.
+ * Open whole thread instead of one folder at a time.  At least an option.
  * Gather new relays from "e" and "p" tags and add them to the relays list, with R and W set to false.  Save the relays list upon shutdown.
  * Allow users to click on R and W checkboxes for relays.  Manual restart to activate those changes.
  * When relay RW flags are changed, automatically close and reopen that relay.
