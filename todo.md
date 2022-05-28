@@ -1,0 +1,19 @@
+This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+
+ * Gather new relays from "e" and "p" tags and add them to the relays list, with R and W set to false.  Save the relays list upon shutdown.
+ * Allow users to click on R and W checkboxes for relays.  Manual restart to activate those changes.
+ * When relay RW flags are changed, automatically close and reopen that relay.
+ * Right click on Author in the article window, to add the author to the `:selected` or `:blocked` field of a tab.  This is probably some kind of hierarchical menu, or maybe a dialog box.
+ * Right click on the id of an article in the article window to add the article id to the :selected or :blocked field of a tab.  Put up a warning if the article is not at the root of a thread; but allow it if the user clicks OK. 
+ * Implement some convenient way to add new tabs, delete old tabs, and rename tabs.
+ * Are there other queries that could be built into tabs?
+ * Implement NIP-08 to handle mentions of users.  Use the @xxx syntax to mean a mention of a user.  
+ * Implement NIP-08 mentions of events by allowing the user to right click on an event in the header tree and select "insert reference" from a popup menu -- or something like that.
+ * Implement clickable links in the article window.  i.e. when an event contains a link, the user should be able to click it.
+ * Right click on event in header tree and select "display in new window" and then display that event in a floating window.  Or something like that.
+ * Improve the usage of sdefs in the code.  Right now they are only partially written, and are never checked except in some tests.
+ * Clean up or replace the Java Schnorr library.
+ * Check the signatures of incoming messages.  This is commented out right now because it is slow.  A better Schnorr library may be necessary.
+ * The threading in the header tree needs rethinking.  Probably we want to restrict events to no more than two appearances in the tree.  One at the leaf of the tree (without the folder icon) and if it is a reply, then once in the thread of the root of that reply.   Right now events appear at every level within the reply chain.  (let the reader understand.)
+ * Figure out a way to save events long term.  My original thought was to batch events into 24 hour chunks and save them in flat files with file names corresponding to dates.   Figure out how to scroll backwards through those saved events.  
+
