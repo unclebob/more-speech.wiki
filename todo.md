@@ -21,6 +21,6 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
 
 ## Done
  * `28 May 2022` Need a way to see the debug details of an event.  Right click on event -> show-details??  Something like that. 
- * `30 May 20221 We need a 'back' button.  So after clicking on citing or root a few times you can go back.  That shouldn't be hard.  `<grin>` Actually it was a nightmare.  
+ * `30 May 2022` We need a 'back' button.  So after clicking on citing or root a few times you can go back.  That shouldn't be hard.  `<grin>` Actually it was a nightmare.  
 
 
