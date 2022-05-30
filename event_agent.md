@@ -1,6 +1,6 @@
 # Event Agent
 
-The `event-agent` is contained within the [[ui-context|architecture]].  I made it an agent because I thought I'd need more thread protection than an `atom` offers.  I'm not so sure I was right.  I've already had to put an `await` in parts of the code to wait for the agent to get resolved.  So it may be best to turn this into an atom at some point.
+The `event-agent` is contained within the [[ui-context|architecture]].  I made it an agent because I needed to serialize the functions that update it.  Specifically the call to `process-event` in the `protocol` module.  That call can be made concurrently on many different threads.  If `event-agent` was an atom, then the `swap!` call might (DOES!) retry and cause events to get added multiple times due to the side-effects in `process-event`.  
 
 Check out the s/defs in the `more-speech.nostr.events` module.
 
