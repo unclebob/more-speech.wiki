@@ -5,6 +5,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * Allow users to click on R and W checkboxes for relays.  Manual restart to activate those changes.
  * When relay RW flags are changed, automatically close and reopen that relay.
  * When relays are added, display them.
+ * We'll probably need a way to prune the `read-event-ids` list after awhile...
  * Right click on Author in the article window, to add the author to the `:selected` or `:blocked` field of a tab.  This is probably some kind of hierarchical menu, or maybe a dialog box.
  * Right click on the id of an article in the article window to add the article id to the :selected or :blocked field of a tab.  Put up a warning if the article is not at the root of a thread; but allow it if the user clicks OK. 
  * Implement some convenient way to add new tabs, delete old tabs, and rename tabs.
