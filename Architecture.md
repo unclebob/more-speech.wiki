@@ -13,7 +13,7 @@ The primary strategy is to use a single global variable named: `ui-context`.  Th
                            :selected-tab nil}))
 
  * **:frame** is the top level swing window, the `JFrame` (if you will) that holds all the other GUI components.
- * **:event-contextt** needs [[it's own page|event_context]].  It contains the `keys`, `tabs`, `nicknames`, and other data needed to process events.
+ * **:event-context** needs [[it's own page|event_context]].  It contains the `keys`, `tabs`, `nicknames`, and other data needed to process events.
  * **:node-map** The keys are event ids.  The value for each key is a list of all the `DefaultMutableTreeNode` objects that represent that event.  See the comment in the source code about that.  Events appear in multiple places within the tree.  I'm not convinced that's a great idea, but...
  * **:orphaned-references** It turns out that when you read events from multiple relays they can come in out of order.  Orphaned references are child events (events that are a reply to some parent) that have come in before the parent.  Think of them as forward references if you like.  We remember them here so that when the parent comes in we can build the tree properly.
  * **:selected-tab** Probably self-explanatory.  This is the name of the currently selected tab.  It is a clojure keyword.  e.g. `:all`.  
