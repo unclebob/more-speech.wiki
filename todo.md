@@ -1,5 +1,6 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
 
+ * Print out envelope errors like "NOTICE" and "EOSE", etc.  
  * Design the UI for kind 7 "Like" and then implement.  
  * Need to show tab filters using nicknames and event abbreviations, probably by right clicking the tab and selecting `info` or something.
  * Open whole thread instead of one folder at a time.  At least an option.
