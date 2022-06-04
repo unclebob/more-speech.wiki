@@ -19,7 +19,6 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * Right click on event in header tree and select "display in new window" and then display that event in a floating window.  Or something like that.
  * Improve the usage of sdefs in the code.  Right now they are only partially written, and are never checked except in some tests.
  * Clean up or replace the Java Schnorr library.
- * Check the signatures of incoming messages.  This is commented out right now because it is slow.  A better Schnorr library may be necessary.
  * The threading in the header tree needs rethinking.  Probably we want to restrict events to no more than two appearances in the tree.  One at the leaf of the tree (without the folder icon) and if it is a reply, then once in the thread of the root of that reply.   Right now events appear at every level within the reply chain.  (let the reader understand.)
  * Figure out a way to save events long term.  My original thought was to batch events into 24 hour chunks and save them in flat files with file names corresponding to dates.   Figure out how to scroll backwards through those saved events.  
 
@@ -27,6 +26,9 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * `28 May 2022` Need a way to see the debug details of an event.  Right click on event -> show-details??  Something like that. 
  * `30 May 2022` We need a 'back' button.  So after clicking on citing or root a few times you can go back.  That shouldn't be hard.  `<grin>` Actually it was a nightmare.  
  * `31 May 2022` Gather new relays from "e" and "p" tags and add them to the relays list, with R and W set to false.  Save the relays list upon shutdown.
+ * `3 June 2022` Check the signatures of incoming messages.  This is commented out right now because it is slow.  A better Schnorr library may be necessary.
+ * `4 June 2022` Got incoming #[n] mentions working for 'p' tags.  NIP-08.  They are replaced with @nickname or @id:nnnn.
+
 
 
 
