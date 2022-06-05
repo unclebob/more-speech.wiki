@@ -13,7 +13,6 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * Right click on the id of an article in the article window to add the article id to the :selected or :blocked field of a tab.  Put up a warning if the article is not at the root of a thread; but allow it if the user clicks OK. 
  * Implement some convenient way to add new tabs, delete old tabs, and rename tabs.
  * Are there other queries that could be built into tabs?
- * Implement NIP-08 to handle mentions of users.  Use the @xxx syntax to mean a mention of a user.  
  * Implement NIP-08 mentions of events by allowing the user to right click on an event in the header tree and select "insert reference" from a popup menu -- or something like that.
  * Implement clickable links in the article window.  i.e. when an event contains a link, the user should be able to click it.
  * Right click on event in header tree and select "display in new window" and then display that event in a floating window.  Or something like that.
@@ -28,6 +27,8 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * `31 May 2022` Gather new relays from "e" and "p" tags and add them to the relays list, with R and W set to false.  Save the relays list upon shutdown.
  * `3 June 2022` Check the signatures of incoming messages.  This is commented out right now because it is slow.  A better Schnorr library may be necessary.
  * `4 June 2022` Got incoming #[n] mentions working for 'p' tags.  NIP-08.  They are replaced with @nickname or @id:nnnn.
+ * `4 June 2022` Implement NIP-08 to handle mentions of users.  Use the @xxx syntax to mean a mention of a user.  
+
 
 
 
