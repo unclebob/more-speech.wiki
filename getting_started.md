@@ -13,4 +13,4 @@ There should now be 6 files in the `private` directory.  You may wish to edit so
  * [[private/read-event-ids|private_read_event_ids]] Ids of messages you've read.
  * [[private/relays|private_relays]] The nostr relays you read from and write to.
  * [[private/tabs|private_tabs]] The tabs you want, and the filters they employ.
- * `migration` Contains the migration level (version number) of the data files.  _Don't touch!_
+ * `private/migration` Contains the migration level (version number) of the data files.  _Don't touch!_
