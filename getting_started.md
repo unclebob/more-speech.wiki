@@ -3,7 +3,6 @@
  * To run the tests: `lein spec`
  * To run the tests with an auto-runner: `lein spec -a`
 
-You can run the tests without doing the setup.
 ## Setup
 The first step is to run the application with `lein run`.  It will do **most** of the setup for you.  The main window will pop up, and if you click the `all` tab you'll see some messages.  `more-speech` has generated a private and public key for you, and given you a temporary user name.  I recommend you quit now and edit `private/keys` file to put a better name into your profile.  If you like you can add the `about` and `picture` too.  
  
