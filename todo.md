@@ -27,7 +27,9 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * `31 May 2022` Gather new relays from "e" and "p" tags and add them to the relays list, with R and W set to false.  Save the relays list upon shutdown.
  * `3 June 2022` Check the signatures of incoming messages.  This is commented out right now because it is slow.  A better Schnorr library may be necessary.
  * `4 June 2022` Got incoming #[n] mentions working for 'p' tags.  NIP-08.  They are replaced with @nickname or @id:nnnn.
- * `4 June 2022` Implement NIP-08 to handle mentions of users.  Use the @xxx syntax to mean a mention of a user.  
+ * `5 June 2022` Implement NIP-08 to handle mentions of users.  Use the @xxx syntax to mean a mention of a user.  
+ * `6 June 2022` Added the migration framework.
+ * `6 June 2022` Ensure :all tab is present.
 
 
 
