@@ -5,13 +5,16 @@
 
 You can run the tests without doing the setup.
 ## Setup
-Before you run `more-speech` you need to set a few things up.  There are currently 5 files that need to be in place.  They should be located in the `private` directory.
+The first step is to run the application with `lein run`.  It will do **most** of the setup for you.  The main window will pop up, and if you click the `all` tab you'll see some messages.  _YOU SHOULD QUIT NOW_ and then edit the `private/keys` file to put your name, public key, and private key into your profile.  If you like you can add the `about` and `picture` too.
+ 
+There should now be 6 files in the `private` directory.  You may wish to edit some of them.
 
- * [[private/keys|private_keys]] Your personal profile.
+ * [[private/keys|private_keys]] Your personal profile.  _YOU MUST EDIT THIS ONE_.
  * [[private/nicknames|private_nicknames]] User nicknames.
  * [[private/read-event-ids|private_read_event_ids]] Ids of messages you've read.
  * [[private/relays|private_relays]] The nostr relays you read from and write to.
  * [[private/tabs|private_tabs]] The tabs you want, and the filters they employ.
+ * `migration` Contains the migration level (version number) of the data files.  _Don't touch!_
 
 ## Running `more-speech`
-Once you have created all the setup files, then you can run `more-speech` with `lein run`.  
+Once you have updated the `private/keys` file, you can run `more-speech` with `lein run`.  
