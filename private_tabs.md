@@ -5,7 +5,6 @@ This file describes the tabs that appear at the top of the `more-speech` window.
 This file should look something like this.
 
 	{
-		:all {:selected [] :blocked []}
 		:follow {
 		  :selected [
 		  	21246770812543932996565263616585479156439335306955512005134730726107870598325
@@ -24,9 +23,7 @@ This file should look something like this.
 		}
 	}
 
-The `:all` tab is necessary.  At some point I'll simply force it to exist and then you won't have to put it here.  But for now, put it here.
-
-The other tabs are optional, and you can have as many as you like, and name them anything you like.  
+These tabs are optional. You can have as many as you like, and name them anything you like.  Or you can have none.  In any case the `all` tab will always be present.
 
 Each tab has two lists:
 
