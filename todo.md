@@ -32,6 +32,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * `6 June 2022` Added the migration framework.
  * `6 June 2022` Ensure :all tab is present.
  * `6 June 2022` Create the first migration 0->1, which automatically build the private directory, generates keys and a temporary user name.
+ * `7 June 2022` Create migration 1->2, fix names in the nicknames file to match the length and character constraints.
 
 
 
