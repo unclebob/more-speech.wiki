@@ -18,5 +18,7 @@ The `16r` is clojure's way of identifying a hexidecimal number.  It doesn't need
 
 The `N` on the end is clojure's way of identifying a `BigInteger`.  
 
+The `name` must be 15 or fewer characters and must match the regular expression [\w\-]+
+
 `more-speech` will update this file for you with every profile it encounters.  It will gradually get larger as you encounter more users.
 
