@@ -1,6 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
  * Add who and when to the content of a reply.  
- * Don't wrap lines that begin with >, in order to preserve the structure of a reply.
  * Word wrap the edit window.
  * Reformat the article info panel, and allow it to resize without killing the fields if they get too small.
  * Print out/pop up envelope errors like "NOTICE" and "EOSE", etc.  
@@ -34,6 +33,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * `6 June 2022` Ensure :all tab is present.
  * `6 June 2022` Create the first migration 0->1, which automatically build the private directory, generates keys and a temporary user name.
  * `7 June 2022` Create migration 1->2, fix names in the nicknames file to match the length and character constraints.
+ * `8 June 2022` Don't wrap lines that begin with >, in order to preserve the structure of a reply.
 
 
 
