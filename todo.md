@@ -22,18 +22,18 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * Figure out a way to save events long term.  My original thought was to batch events into 24 hour chunks and save them in flat files with file names corresponding to dates.   Figure out how to scroll backwards through those saved events.  
 
 ## Done
- * `28 May 2022` Need a way to see the debug details of an event.  Right click on event -> show-details??  Something like that. 
- * `30 May 2022` We need a 'back' button.  So after clicking on citing or root a few times you can go back.  That shouldn't be hard.  `<grin>` Actually it was a nightmare.  
- * `31 May 2022` Gather new relays from "e" and "p" tags and add them to the relays list, with R and W set to false.  Save the relays list upon shutdown.
- * ` 3 June 2022` Check the signatures of incoming messages.  This is commented out right now because it is slow.  A better Schnorr library may be necessary.
- * ` 4 June 2022` Got incoming #[n] mentions working for 'p' tags.  NIP-08.  They are replaced with @nickname or @id:nnnn.
- * ` 5 June 2022` Implement NIP-08 to handle mentions of users.  Use the @xxx syntax to mean a mention of a user.  
- * ` 6 June 2022` Added the migration framework.
- * ` 6 June 2022` Ensure :all tab is present.
- * ` 6 June 2022` Create the first migration 0->1, which automatically build the private directory, generates keys and a temporary user name.
- * ` 7 June 2022` Create migration 1->2, fix names in the nicknames file to match the length and character constraints.
- * ` 8 June 2022` Don't wrap lines that begin with >, in order to preserve the structure of a reply.
  * `12 June 2022` Add who and when to the content of a reply.  
+ * ` 8 June 2022` Don't wrap lines that begin with >, in order to preserve the structure of a reply.
+ * ` 7 June 2022` Create migration 1->2, fix names in the nicknames file to match the length and character constraints.
+ * ` 6 June 2022` Create the first migration 0->1, which automatically build the private directory, generates keys and a temporary user name.
+ * ` 6 June 2022` Ensure :all tab is present.
+ * ` 6 June 2022` Added the migration framework.
+ * ` 5 June 2022` Implement NIP-08 to handle mentions of users.  Use the @xxx syntax to mean a mention of a user.  
+ * ` 4 June 2022` Got incoming #[n] mentions working for 'p' tags.  NIP-08.  They are replaced with @nickname or @id:nnnn.
+ * ` 3 June 2022` Check the signatures of incoming messages.  This is commented out right now because it is slow.  A better Schnorr library may be necessary.
+ * `30 May 2022` We need a 'back' button.  So after clicking on citing or root a few times you can go back.  That shouldn't be hard.  `<grin>` Actually it was a nightmare.  
+ * `28 May 2022` Need a way to see the debug details of an event.  Right click on event -> show-details??  Something like that. 
+ * `31 May 2022` Gather new relays from "e" and "p" tags and add them to the relays list, with R and W set to false.  Save the relays list upon shutdown.
 
 
 
