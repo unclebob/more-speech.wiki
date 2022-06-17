@@ -18,4 +18,4 @@ The primary strategy is to use a single global variable named: `ui-context`.  Th
  * **:orphaned-references** It turns out that when you read events from multiple relays they can come in out of order.  Orphaned references are child events (events that are a reply to some parent) that have come in before the parent.  Think of them as forward references if you like.  We remember them here so that when the parent comes in we can build the tree properly.
  * **:selected-tab** Probably self-explanatory.  This is the name of the currently selected tab.  It is a clojure keyword.  e.g. `:all`.  
 
-See [[Event Agent|event_agent]].
+See [[Event Context|event_context]].
