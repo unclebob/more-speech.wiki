@@ -1,5 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
- * Word wrap the edit window.
+ * Make "include-reply" an option of some kind.
  * Reformat the article info panel, and allow it to resize without killing the fields if they get too small.
  * Print out/pop up envelope errors like "NOTICE" and "EOSE", etc.  
  * Design the UI for kind 7 "Like" and then implement.  
@@ -22,6 +22,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * Figure out a way to save events long term.  My original thought was to batch events into 24 hour chunks and save them in flat files with file names corresponding to dates.   Figure out how to scroll backwards through those saved events.  
 
 ## Done
+ * `16 June 2022` Word wrap the edit window.
  * `12 June 2022` Add who and when to the content of a reply.  
  * `08 June 2022` Don't wrap lines that begin with >, in order to preserve the structure of a reply.
  * `07 June 2022` Create migration 1->2, fix names in the nicknames file to match the length and character constraints.
