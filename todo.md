@@ -23,6 +23,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * Figure out a way to save events long term.  My original thought was to batch events into 24 hour chunks and save them in flat files with file names corresponding to dates.   Figure out how to scroll backwards through those saved events.  
 
 ## Done
+ * `17 June 2022` Save events to messages/message-file.  Read in at startup.  Set subscription time to just before last old message.
  * `16 June 2022` Word wrap the edit window.
  * `12 June 2022` Add who and when to the content of a reply.  
  * `08 June 2022` Don't wrap lines that begin with >, in order to preserve the structure of a reply.
