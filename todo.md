@@ -1,4 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+ * Search function searches profiles, messages, subjects, nicknames, pubkeys, ids, tags, etc.  
  * When a relay closes, note it in the relays structure, and attempt to reopen.
  * Make "include-reply" an option of some kind.
  * Reformat the article info panel, and allow it to resize without killing the fields if they get too small.
