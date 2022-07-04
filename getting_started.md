@@ -6,10 +6,11 @@
 ## Setup
 The first step is to run the application with `lein run`.  It will do **most** of the setup for you.  The main window will pop up, and if you click the `all` tab you'll see some messages.  `more-speech` has generated a private and public key for you, and given you a temporary user name.  I recommend you quit now and edit `private/keys` file to put a better name into your profile.  If you like you can add the `about` and `picture` too.  And if you already have public and private keys from some other source, you can replace the automatically generated ones.
  
-There should now be 6 files in the `private` directory.  You may wish to edit some of them.
+There should now be several files in the `private` directory.  You may wish to edit some of them.
 
  * [[private/keys|private_keys]] Your personal profile. .
- * [[private/nicknames|private_nicknames]] User nicknames.
+ * [[private/nicknames|private_nicknames]] User nicknames. -- DEPRECATED --
+ * [[private/profiles|private_profiles]] User profiles.
  * [[private/read-event-ids|private_read_event_ids]] Ids of messages you've read.
  * [[private/relays|private_relays]] The nostr relays you read from and write to.
  * [[private/tabs|private_tabs]] The tabs you want, and the filters they employ.
