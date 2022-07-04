@@ -10,6 +10,7 @@ The `event-agent` contains:
       :chronological-text-events []
       :text-event-map {}
       :nicknames {}
+      :profiles {}
       :keys {}
       :read-event-ids #{}
       :tabs {}
