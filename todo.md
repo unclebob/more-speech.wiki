@@ -16,7 +16,6 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * Implement some convenient way to add new tabs, delete old tabs, and rename tabs.
  * Are there other queries that could be built into tabs?
  * Implement NIP-08 mentions of events by allowing the user to right click on an event in the header tree and select "insert reference" from a popup menu -- or something like that.
- * Implement clickable links in the article window.  i.e. when an event contains a link, the user should be able to click it.
  * Right click on event in header tree and select "display in new window" and then display that event in a floating window.  Or something like that.
  * Improve the usage of sdefs in the code.  Right now they are only partially written, and are never checked except in some tests.
  * Clean up or replace the Java Schnorr library.
@@ -24,6 +23,8 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * Figure out a way to save events long term.  My original thought was to batch events into 24 hour chunks and save them in flat files with file names corresponding to dates.   Figure out how to scroll backwards through those saved events.  
 
 ## Done
+ * `10 July 2022` by @sathwikmatsa Implement clickable links in the article window.  i.e. when an event contains a link, the user should be able to click it.
+ * `05 July 2022` Migration 5. Replace nicknames with profiles.
  * `17 June 2022` The 'selected' ids in the tabs file should also select for 'p' tags.
  * `17 June 2022` Save events to messages/message-file.  Read in at startup.  Set subscription time to just before last old message.
  * `16 June 2022` Word wrap the edit window.
