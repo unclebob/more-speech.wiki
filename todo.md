@@ -29,6 +29,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * Figure out a way to save events long term.  My original thought was to batch events into 24 hour chunks and save them in flat files with file names corresponding to dates.   Figure out how to scroll backwards through those saved events.  
 ## Bugs
  * Sometimes when you hit the `reply` button, the article it loads into the reply window is not the article being displayed in the article window.  I presume it is loading a previously selected article.  This may have something to do with the `back` button.
+ * `events/fix-name` don't save the shortened name in the profile, only shorten the name when displaying it.  Ugh.  
 
 ## Done
  * `10 July 2022` by @sathwikmatsa Implement clickable links in the article window.  i.e. when an event contains a link, the user should be able to click it.
