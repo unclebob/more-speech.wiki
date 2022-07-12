@@ -1,4 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+ * Add search in article tree window.
  * Attempt to reopen relays when they close or issue errors.  Disable them after 3 retries and don't allow messages to be sent to them.  
  * Allow formatting of articles using markdown.
  * Search function searches profiles, messages, subjects, nicknames, pubkeys, ids, tags, etc.  
