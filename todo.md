@@ -1,4 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+ * Add regular expression matching to the `selected` and `blocked` sections of tabs.  The regular expression should be applied to the profile name of the sending user.  (e.g. #"tostr_.*")
  * Allow selection and copy in `get info` window when right clicking an article in the article tree.
  * Add search in article tree window.
  * Attempt to reopen relays when they close or issue errors.  Disable them after 3 retries and don't allow messages to be sent to them.  
