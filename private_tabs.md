@@ -42,13 +42,9 @@ This file should look something like this.
         77536256373972015130221124530604418506859884619345595144627549765918093447893N
         93044564400230295125860047269359949646347610635159684045417339634109539361448N],
        :name "no-headlines"}
-      {:selected
-       [93044564400230295125860047269359949646347610635159684045417339634109539361448N],
-       :blocked [],
-       :name "tostr_bot"}]
+      ]
 
-
-These tabs are optional. You can have as many as you like, and name them anything you like.  Or you can have none.  In any case the `all` tab will always be present.
+These tabs are optional. You can have as many as you like, and name them anything you like.  Or you can have none.  In any case an `all` tab will be created if not present.
 
 Each tab has two lists:
 
