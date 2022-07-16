@@ -33,6 +33,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * `events/fix-name` don't save the shortened name in the profile, only shorten the name when displaying it.  Ugh.  
 
 ## Done
+ * `16 July 2022` Migration 6.  Changed tabs file to tab-list and refactored all code to conform.
  * `10 July 2022` by @sathwikmatsa Implement clickable links in the article window.  i.e. when an event contains a link, the user should be able to click it.
  * `05 July 2022` Migration 5. Replace nicknames with profiles.
  * `17 June 2022` The 'selected' ids in the tabs file should also select for 'p' tags.
