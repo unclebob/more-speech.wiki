@@ -13,5 +13,5 @@ There should now be several files in the `private` directory.  You may wish to e
  * [[private/profiles|private_profiles]] User profiles.
  * [[private/read-event-ids|private_read_event_ids]] Ids of messages you've read.
  * [[private/relays|private_relays]] The nostr relays you read from and write to.
- * [[private/tabs|private_tabs]] The tabs you want, and the filters they employ.
+ * [[private/tabs-list|private_tabs]] The tabs you want, and the filters they employ.
  * `private/migration` Contains the migration level (version number) of the data files.  _Don't touch!_
