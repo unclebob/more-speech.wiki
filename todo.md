@@ -28,11 +28,12 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * Clean up or replace the Java Schnorr library.
  * The threading in the header tree needs rethinking.  Probably we want to restrict events to no more than two appearances in the tree.  One at the leaf of the tree (without the folder icon) and if it is a reply, then once in the thread of the root of that reply.   Right now events appear at every level within the reply chain.  (let the reader understand.)
  * Figure out a way to save events long term.  My original thought was to batch events into 24 hour chunks and save them in flat files with file names corresponding to dates.   Figure out how to scroll backwards through those saved events.  
+
 ## Bugs
- * Sometimes when you hit the `reply` button, the article it loads into the reply window is not the article being displayed in the article window.  I presume it is loading a previously selected article.  This may have something to do with the `back` button.
  * `events/fix-name` don't save the shortened name in the profile, only shorten the name when displaying it.  Ugh.  
 
 ## Done
+ * `17 July 2022` FIXED: Sometimes when you hit the `reply` button, the article it loads into the reply window is not the article being displayed in the article window.  I presume it is loading a previously selected article.  This may have something to do with the `back` button.
  * `16 July 2022` Migration 6.  Changed tabs file to tab-list and refactored all code to conform.
  * `10 July 2022` by @sathwikmatsa Implement clickable links in the article window.  i.e. when an event contains a link, the user should be able to click it.
  * `05 July 2022` Migration 5. Replace nicknames with profiles.
