@@ -1,6 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
- * Deal with very old events coming in from relays, we don't want them erasing all the events from old daily files.
- * Don't check signatures when reading events from file.
+ * When a profile arrives, check usernames against others, and add a disambiguator number e.g. -1 or something.
  * Right clicking an id in the article info panel should pop up a menu with `Copy to Clipboard`.
  * In `article-tree/should-add-event?` explicit selection of an event should override generic blocking of an event.  e.g. if some id is specifically selected, then a regular expression match should not block it.
  * Add regular expression matching to the `selected` and `blocked` sections of tabs.  The regular expression should be applied to the profile name of the sending user.  (e.g. #"tostr_.*")
