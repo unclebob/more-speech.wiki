@@ -1,3 +1,3 @@
 # Uncle Bob Q&A Sessions.
 
-First, follow the [[Getting_started]]
+ 1 Follow the [[Getting Started|Getting_started]] instructions.
