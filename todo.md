@@ -1,4 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+ * generate pubkey once, after that trust the pubkey that's in the keys file.  Don't generate it again.  
  * When a profile arrives, check usernames against others, and add a disambiguator number e.g. -1 or something.
  * Right clicking an id in the article info panel should pop up a menu with `Copy to Clipboard`.
  * In `article-tree/should-add-event?` explicit selection of an event should override generic blocking of an event.  e.g. if some id is specifically selected, then a regular expression match should not block it.
