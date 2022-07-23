@@ -1,6 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
- * generate pubkey once, after that trust the pubkey that's in the keys file.  Don't generate it again.  
- * When a profile arrives, check usernames against others, and add a disambiguator number e.g. -1 or something.
+
  * Right clicking an id in the article info panel should pop up a menu with `Copy to Clipboard`.
  * In `article-tree/should-add-event?` explicit selection of an event should override generic blocking of an event.  e.g. if some id is specifically selected, then a regular expression match should not block it.
  * Add regular expression matching to the `selected` and `blocked` sections of tabs.  The regular expression should be applied to the profile name of the sending user.  (e.g. #"tostr_.*")
@@ -34,6 +33,8 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * `events/fix-name` don't save the shortened name in the profile, only shorten the name when displaying it.  Ugh.  
 
 ## Done
+ * `23-July 2022 generate pubkey once, after that trust the pubkey that's in the keys file.  Don't generate it again.  
+ * `23-July 2022 When a profile arrives, check usernames against others, and add a disambiguator number e.g. -1 or something.
  * `20-July 2022` Message file is broken up into daily files.  `config/days-to-read` tells us now many days to read on startup.  Only changed days are written upon close.
  * `17 July 2022` FIXED: Sometimes when you hit the `reply` button, the article it loads into the reply window is not the article being displayed in the article window.  I presume it is loading a previously selected article.  This may have something to do with the `back` button.
  * `16 July 2022` Migration 6.  Changed tabs file to tab-list and refactored all code to conform.
