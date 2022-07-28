@@ -29,12 +29,13 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * The threading in the header tree needs rethinking.  Probably we want to restrict events to no more than two appearances in the tree.  One at the leaf of the tree (without the folder icon) and if it is a reply, then once in the thread of the root of that reply.   Right now events appear at every level within the reply chain.  (let the reader understand.)
 
 ## Bugs
- * `events/fix-name` don't save the shortened name in the profile, only shorten the name when displaying it.  Ugh.  
+ * Tab menu actions that relaunch will crash if done while messages are being read in from files.  (I think).   
 
 ## Done
  * `28 July 2022` Right click on article in article tree brings up menu for selecting and blocking authors and articles in tabs.
  * `28 July 2022` Implement some convenient way to add new tabs, and delete old tabs.
  * `28 July 2022` Change name of tab.
+ * `23 July 2022` `events/fix-name` don't save the shortened name in the profile, only shorten the name when displaying it.  Ugh.
  * `23-July 2022` generate pubkey once, after that trust the pubkey that's in the keys file.  Don't generate it again.  
  * `23-July 2022` When a profile arrives, check usernames against others, and add a disambiguator number e.g. -1 or something.
  * `20-July 2022` Message file is broken up into daily files.  `config/days-to-read` tells us now many days to read on startup.  Only changed days are written upon close.
