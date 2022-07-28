@@ -21,7 +21,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * We'll probably need a way to prune the `read-event-ids` list after awhile...
  * Right click on Author in the article window, to add the author to the `:selected` or `:blocked` field of a tab.  This is probably some kind of hierarchical menu, or maybe a dialog box.
  * Right click on the id of an article in the article window to add the article id to the :selected or :blocked field of a tab.  Put up a warning if the article is not at the root of a thread; but allow it if the user clicks OK. 
- * Implement some convenient way to add new tabs, delete old tabs, and rename tabs.
+ * Implement some convenient way to add new tabs, and delete old tabs.
  * Are there other queries that could be built into tabs?
  * Implement NIP-08 mentions of events by allowing the user to right click on an event in the header tree and select "insert reference" from a popup menu -- or something like that.
  * Right click on event in header tree and select "display in new window" and then display that event in a floating window.  Or something like that.
@@ -33,6 +33,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * `events/fix-name` don't save the shortened name in the profile, only shorten the name when displaying it.  Ugh.  
 
 ## Done
+ * `28 July 2022 Change name of tab.
  * `23-July 2022 generate pubkey once, after that trust the pubkey that's in the keys file.  Don't generate it again.  
  * `23-July 2022 When a profile arrives, check usernames against others, and add a disambiguator number e.g. -1 or something.
  * `20-July 2022` Message file is broken up into daily files.  `config/days-to-read` tells us now many days to read on startup.  Only changed days are written upon close.
