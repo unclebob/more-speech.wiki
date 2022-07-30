@@ -1,4 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+ * Right click on an article or user name to change that user's profile name.  Adjust any other profile names to not conflict.  Record to make the decision permanent in a configuration variable.
  * a new 'configuration' file that gets read in when more-speech starts and that are used for infrequently changed user options.
  * Options in the configuration file, send-profile-every-n-hours, read-profiles-every-n-hours.  :never and :once are allowed options. Also last-time-profile-sent, and last-time-profiles-read will keep track of the last time those events were triggered.
  * Right clicking an id in the article info panel should pop up a menu with `Copy to Clipboard`.
