@@ -13,7 +13,7 @@ This file contains your user profile. It should look like this:
  * **name:** This is the name you have chosen for yourself.
  * **about:** Anything description you want.
  * **picture:** The url of your avatar, make sure you access it with `https`.
- * **public-key:** A string containing your 32 byte public key in lower case hexidecimal.  
- * **private-key:** A string containing your 32 byte _private_ key in lower case hexidecimal.  Having this key in plain text in a text file should encourage you to keep your computer password protected.
+ * **public-key:** A string containing your 32 byte public key in lower case hexadecimal.  
+ * **private-key:** A string containing your 32 byte _private_ key in lower case hexadecimal.  Having this key in plain text in a text file should encourage you to keep your computer password protected.
  
-  When you start up `more-speech` it automatically sends your profile to the relays you have selected for writing (see [[private/relays|private_relays]])
+  When you start up `more-speech` it checks your [[`private/user-configuration`|user_configuration]] settings to determine if it is time to send your profile out to the network.  It will also send it out if you have made any changes in the `keys` file.
