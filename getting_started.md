@@ -15,11 +15,11 @@ The first time you run the application it will do **most** of the setup for you.
  
 There should now be several files in the `private` directory.  You may wish to edit some of them.
 
- * [[private/keys|private_keys]] Your personal profile. .
- * [[private/nicknames|private_nicknames]] User nicknames. -- DEPRECATED --
+ * [[private/keys|private_keys]] Your personal profile.
+ * [[private/user-configuration|user_configuration]] Configuration variables allowing you to control more-speech behavior.
  * [[private/profiles|private_profiles]] User profiles.
  * [[private/read-event-ids|private_read_event_ids]] Ids of messages you've read.
  * [[private/relays|private_relays]] The nostr relays you read from and write to.
  * [[private/tabs-list|private_tabs]] The tabs you want, and the filters they employ.
  * `private/migration` Contains the migration level (version number) of the data files.  _Don't touch!_
- * `private/messages` Is a directory containing daily message files.  The last `N` of these are read in by `more-speech` on startup so that `N` days of messages are displayed in your tabs.  `N` defaults to 10 but can be configured in the `more-speech/config` file.   
+ * `private/messages` Is a directory containing daily message files.  The last `N` of these are read in by `more-speech` on startup so that `N` days of messages are displayed in your tabs.  `N` defaults to 10 but can be configured in the `more-speech/config` source-file.   
