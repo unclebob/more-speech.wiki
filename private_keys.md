@@ -16,4 +16,4 @@ This file contains your user profile. It should look like this:
  * **public-key:** A string containing your 32 byte public key in lower case hexadecimal.  
  * **private-key:** A string containing your 32 byte _private_ key in lower case hexadecimal.  Having this key in plain text in a text file should encourage you to keep your computer password protected.
  
-  When you start up `more-speech` it checks your [[`private/user-configuration`|user_configuration]] settings to determine if it is time to send your profile out to the network.  It will also send it out if you have made any changes in the `keys` file.
+  When you start up `more-speech` it checks your [[private/user-configuration|user_configuration]] settings to determine if it is time to send your profile out to the network.  It will also send it out if you have made any changes in the `keys` file.
