@@ -1,7 +1,6 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
  * Right click on an article or user name to change that user's profile name.  Adjust any other profile names to not conflict.  Record to make the decision permanent in a configuration variable.
- * a new 'configuration' file that gets read in when more-speech starts and that are used for infrequently changed user options.
- * Options in the configuration file, send-profile-every-n-hours, read-profiles-every-n-hours.  :never and :once are allowed options. Also last-time-profile-sent, and last-time-profiles-read will keep track of the last time those events were triggered.
+ * Options in the configuration file to read in all kind-0 messages.  
  * Right clicking an id in the article info panel should pop up a menu with `Copy to Clipboard`.
  * In `article-tree/should-add-event?` explicit selection of an event should override generic blocking of an event.  e.g. if some id is specifically selected, then a regular expression match should not block it.
  * Add regular expression matching to the `selected` and `blocked` sections of tabs.  The regular expression should be applied to the profile name of the sending user.  (e.g. #"tostr_.*")
@@ -34,6 +33,8 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * Tab menu actions that relaunch will crash if done while messages are being read in from files.  (I think).   
 
 ## Done
+ * `30 July 2022` Added :export-user-profile group to user-configuration to allow the user to specify the number of days between sending profile metadata.  Also made sure that profile metadata will be sent if the keys file is modified.
+ * `30 July 2022` Migration 8, a new 'configuration' file that gets read in when more-speech starts and that are used for infrequently changed user options.
  * `28 July 2022` Right click on article in article tree brings up menu for selecting and blocking authors and articles in tabs.
  * `28 July 2022` Implement some convenient way to add new tabs, and delete old tabs.
  * `28 July 2022` Change name of tab.
