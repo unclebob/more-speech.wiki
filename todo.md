@@ -1,6 +1,6 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
  * Move other config variables to user-configuration: e.g. days-to-read.
- * Right click on an article or user name to change that user's profile name.  Adjust any other profile names to not conflict.  Record to make the decision permanent in a configuration variable.
+ * Right click on an article or user name to change that user's profile name.  Adjust any other profile names to not conflict.  Record to make the decision permanent in that user's profile.
  * Right clicking an id in the article info panel should pop up a menu with `Copy to Clipboard`.
  * In `article-tree/should-add-event?` explicit selection of an event should override generic blocking of an event.  e.g. if some id is specifically selected, then a regular expression match should not block it.
  * Add regular expression matching to the `selected` and `blocked` sections of tabs.  The regular expression should be applied to the profile name of the sending user.  (e.g. #"tostr_.*")
