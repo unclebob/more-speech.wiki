@@ -31,6 +31,10 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
 ## Bugs
  * Tab menu actions that relaunch will crash if done while messages are being read in from files.  (I think).   
 
+## Ideas to Ponder
+ * Come up with a way to create kind:3 message to communicate trusted users out to the network.  
+ * Come up with a way to request trusted users of other users.  Should this just be downloaded every N days like kind:0?  Should we keep it in the private/profile?
+
 ## Done
  * `31 July 2022` :import-metadata options in the user-configuration file to read in all kind-0 messages.   
  * `30 July 2022` Added :export-user-profile group to user-configuration to allow the user to specify the number of days between sending profile metadata.  Also made sure that profile metadata will be sent if the keys file is modified.
