@@ -1,6 +1,6 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+ * See `TrustedUser` story below.
  * Move other config variables to user-configuration: e.g. days-to-read.
- * Right click on an article or user name to change that user's profile name.  Adjust any other profile names to not conflict.  Record to make the decision permanent in that user's profile.
  * Right clicking an id in the article info panel should pop up a menu with `Copy to Clipboard`.
  * In `article-tree/should-add-event?` explicit selection of an event should override generic blocking of an event.  e.g. if some id is specifically selected, then a regular expression match should not block it.
  * Add regular expression matching to the `selected` and `blocked` sections of tabs.  The regular expression should be applied to the profile name of the sending user.  (e.g. #"tostr_.*")
@@ -32,9 +32,10 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
 ## Bugs
  * Tab menu actions that relaunch will crash if done while messages are being read in from files.  (I think).   
 
+## Stories
+ * `TrustedUser` See NIP-02.  Users of more-speech can designate certain trusted people.  The names of trusted people shown unadorned.  The names of users who are not trusted are shown in parentheses. e.g. (billybob) is not trusted.  The right third of the article pane will display the author's profile and a list of users who trust him.  A `Trust` button will be present.  When pressed, that user will be deemed trusted.  An `Remove Trust` button will be present for trusted users.  The mechanism for trust is the kind:3 message described in NIP-02.  All kind-3 message will be read periodically and kept in the private/web-of-trust file.  More-speech will send a kind:3 whenever a user is trusted or trust is removed.
+
 ## Ideas to Ponder
- * Come up with a way to create kind:3 message to communicate trusted users out to the network.  
- * Come up with a way to request trusted users of other users.  Should this just be downloaded every N days like kind:0?  Should we keep it in the private/profile?
 
 ## Done
  * `31 July 2022` :import-metadata options in the user-configuration file to read in all kind-0 messages.   
