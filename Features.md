@@ -3,12 +3,16 @@
    * Each tab shows a different selection of messages.  
    * You can add/remove users and message threads from tabs by right clicking on articles.
    *  You can also rename and delete tabs by right clicking on the tabs themselves.
- * The scrolling list of articles within each tab.
-   * The articles are summarized in this list.
+ * The scrolling list of articles within the selected tab display authors, dates, and subjects.
    * Folder icons indicate that the article is part of a reply thread.
      * Click on the folder to see the previous article in the thread.
    * Names in parentheses are users you have not trusted yet.
      * Untrusted users have profile names that they choose.
      * Trusted users have names that you choose for them.
      * You can trust a user by right clicking on an article that they wrote.
+   * Click on an article to see the full text in the article window.
+     * The fields in the article window can be hovered or clicked.
+       * Citing: Clicking on this takes you to the cited article.  
+       * Root: Clicking on this takes you to the root of the thread.
+       * Relays: Hovering on this shows all the relays this article was received from. 
   
