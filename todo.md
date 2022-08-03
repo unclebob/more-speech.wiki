@@ -1,5 +1,6 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
  * Implement un-trust.
+ * Show second level trusted users.  (users trusted by users I trust).  "someguy<-someguyITrust"
  * Show list of trusted users.
  * Move other config variables to user-configuration: e.g. days-to-read.
  * Right clicking an id in the article info panel should pop up a menu with `Copy to Clipboard`.
