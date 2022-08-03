@@ -1,5 +1,6 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
- * See `TrustedUser` story below.
+ * Implement un-trust.
+ * Show list of trusted users.
  * Move other config variables to user-configuration: e.g. days-to-read.
  * Right clicking an id in the article info panel should pop up a menu with `Copy to Clipboard`.
  * In `article-tree/should-add-event?` explicit selection of an event should override generic blocking of an event.  e.g. if some id is specifically selected, then a regular expression match should not block it.
@@ -32,12 +33,10 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
 ## Bugs
  * Tab menu actions that relaunch will crash if done while messages are being read in from files.  (I think).   
 
-## Stories
- * `TrustedUser` See NIP-02.  Users of more-speech can designate certain trusted people.  The names of trusted people shown unadorned.  The names of users who are not trusted are shown in parentheses. e.g. (billybob) is not trusted.  The right third of the article pane will display the author's profile and a list of users who trust him.  A `Trust` button will be present.  When pressed, that user will be deemed trusted.  An `Remove Trust` button will be present for trusted users.  The mechanism for trust is the kind:3 message described in NIP-02.  All kind-3 message will be read periodically and kept in the private/web-of-trust file.  More-speech will send a kind:3 whenever a user is trusted or trust is removed.
-
 ## Ideas to Ponder
 
 ## Done
+ * `03 Aug 20221 Added web-of-trust.  Read-in kind-3, display untrusted in parents.  Right click to trust.
  * `31 July 2022` :import-metadata options in the user-configuration file to read in all kind-0 messages.   
  * `30 July 2022` Added :export-user-profile group to user-configuration to allow the user to specify the number of days between sending profile metadata.  Also made sure that profile metadata will be sent if the keys file is modified.
  * `30 July 2022` Migration 8, a new 'configuration' file that gets read in when more-speech starts and that are used for infrequently changed user options.
