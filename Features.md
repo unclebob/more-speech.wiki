@@ -11,8 +11,12 @@
      * Trusted users have names that you choose for them.
      * You can trust a user by right clicking on an article that they wrote.
    * Click on an article to see the full text in the article window.
-     * The fields in the article window can be hovered or clicked.
-       * Citing: Clicking on this takes you to the cited article.  
-       * Root: Clicking on this takes you to the root of the thread.
-       * Relays: Hovering on this shows all the relays this article was received from. 
+ * The Article Window
+   * The fields in the article window can be hovered or clicked.
+     * Citing: Clicking on this takes you to the cited article.  
+     * Root: Clicking on this takes you to the root of the thread.
+     * Relays: Hovering on this shows all the relays this article was received from. 
+   * The Back and Forward buttons move you chronologically through the history of articles that you have viewed.
+   * The Create button allows you to create and send a new message.
+   * The Reply button allows you to reply to the current message in the article window.
   
