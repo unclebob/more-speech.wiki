@@ -7,8 +7,9 @@
    * Folder icons indicate that the article is part of a reply thread.
      * Click on the folder to see the previous article in the thread.
    * Names in parentheses are users you have not trusted yet.
-     * Untrusted users have profile names that they choose.
+     * Untrusted users are displayed with profile names that _they_ choose.
      * Trusted users have names that you choose for them.
+     * users trusted by people you trust are displayed as "someUser<-trustedUser"
      * You can trust a user by right clicking on an article that they wrote.
    * Click on an article to see the full text in the article window.
  * The Article Window
