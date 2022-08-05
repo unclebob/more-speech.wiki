@@ -1,6 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
  * Implement un-trust.
- * Show second level trusted users.  (users trusted by users I trust).  "someguy<-someguyITrust"
  * Show list of trusted users.
  * Move other config variables to user-configuration: e.g. days-to-read.
  * Right clicking an id in the article info panel should pop up a menu with `Copy to Clipboard`.
@@ -37,7 +36,8 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
 ## Ideas to Ponder
 
 ## Done
- * `03 Aug 20221 Added web-of-trust.  Read-in kind-3, display untrusted in parents.  Right click to trust.
+ * `04 Aug 2022` Show second level trusted users.  (users trusted by users I trust).  "someguy<-someguyITrust"
+ * `03 Aug 2022` Added web-of-trust.  Read-in kind-3, display untrusted in parents.  Right click to trust.
  * `31 July 2022` :import-metadata options in the user-configuration file to read in all kind-0 messages.   
  * `30 July 2022` Added :export-user-profile group to user-configuration to allow the user to specify the number of days between sending profile metadata.  Also made sure that profile metadata will be sent if the keys file is modified.
  * `30 July 2022` Migration 8, a new 'configuration' file that gets read in when more-speech starts and that are used for infrequently changed user options.
