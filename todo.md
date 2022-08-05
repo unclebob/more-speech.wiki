@@ -2,7 +2,6 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * Implement un-trust.
  * Show list of trusted users.
  * Move other config variables to user-configuration: e.g. days-to-read.
- * Right clicking an id in the article info panel should pop up a menu with `Copy to Clipboard`.
  * In `article-tree/should-add-event?` explicit selection of an event should override generic blocking of an event.  e.g. if some id is specifically selected, then a regular expression match should not block it.
  * Add regular expression matching to the `selected` and `blocked` sections of tabs.  The regular expression should be applied to the profile name of the sending user.  (e.g. #"tostr_.*")
  * Allow selection and copy in `get info` window when right clicking an article in the article tree.
@@ -36,6 +35,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
 ## Ideas to Ponder
 
 ## Done
+ * `05 Aug 2022` Thanks @koonopek! Right clicking an id in the article info panel should pop up a menu with `Copy to Clipboard`.
  * `04 Aug 2022` Show second level trusted users.  (users trusted by users I trust).  "someguy<-someguyITrust"
  * `03 Aug 2022` Added web-of-trust.  Read-in kind-3, display untrusted in parents.  Right click to trust.
  * `31 July 2022` :import-metadata options in the user-configuration file to read in all kind-0 messages.   
