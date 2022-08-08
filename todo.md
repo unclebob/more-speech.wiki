@@ -1,4 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+ * use trusted names in @ processing.
  * Implement un-trust.
  * Show list of trusted users.
  * The menu that adds an article to a tab should add the root, not the article id.
