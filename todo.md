@@ -1,5 +1,4 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
- * use trusted names in @ processing.
  * Implement un-trust.
  * Show list of trusted users.
  * The menu that adds an article to a tab should add the root, not the article id.
@@ -37,6 +36,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
 ## Ideas to Ponder
 
 ## Done
+ * `09 Aug 2022` use trusted names in @ and #[] processing.
  * `05 Aug 2022` Thanks @koonopek! Right clicking an id in the article info panel should pop up a menu with `Copy to Clipboard`.
  * `04 Aug 2022` Show second level trusted users.  (users trusted by users I trust).  "someguy<-someguyITrust"
  * `03 Aug 2022` Added web-of-trust.  Read-in kind-3, display untrusted in parents.  Right click to trust.
