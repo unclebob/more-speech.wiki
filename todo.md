@@ -34,6 +34,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * Tab menu actions that relaunch will crash if done while messages are being read in from files.  (I think).   
 
 ## Ideas to Ponder
+ * a permanent "trusted" tab, which contains all trusted users and cannot be modified or deleted.
 
 ## Done
  * `09 Aug 2022` use trusted names in @ and #[] processing.
