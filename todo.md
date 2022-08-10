@@ -2,7 +2,6 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * Protect against malformed tags (e.g. :OPENPGP:)
  * Implement un-trust.
  * Show list of trusted users.
- * The menu that adds an article to a tab should add the root, not the article id.
  * Move other config variables to user-configuration: e.g. days-to-read.
  * Add relays from all sources of relay recommendations, e.g. contact lists and other events.
  * In `article-tree/should-add-event?` explicit selection of an event should override generic blocking of an event.  e.g. if some id is specifically selected, then a regular expression match should not block it.
@@ -39,6 +38,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * a permanent "trusted" tab, which contains all trusted users and cannot be modified or deleted.
 
 ## Done
+ * `10 Aug 2022` The menu that adds an article to a tab should add the root, not the article id.
  * `09 Aug 2022` use trusted names in @ and #[] processing.
  * `05 Aug 2022` Thanks @koonopek! Right clicking an id in the article info panel should pop up a menu with `Copy to Clipboard`.
  * `04 Aug 2022` Show second level trusted users.  (users trusted by users I trust).  "someguy<-someguyITrust"
