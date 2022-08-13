@@ -1,4 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+ * Saved events, in a 'saved' tab.  
  * Some way to use @ with raw pubkeys.
  * Protect against malformed tags (e.g. :OPENPGP:)
  * Implement un-trust.
