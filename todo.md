@@ -1,7 +1,6 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
  * Saved events, in a 'saved' tab.  
  * Some way to use @ with raw pubkeys.
- * Protect against malformed tags (e.g. :OPENPGP:)
  * Implement un-trust.
  * Show list of trusted users.
  * Move other config variables to user-configuration: e.g. days-to-read.
@@ -40,6 +39,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * a permanent "trusted" tab, which contains all trusted users and cannot be modified or deleted.
 
 ## Done
+ * `14 Aug 2022` Protect against malformed tags (e.g. :OPENPGP:
  * `10 Aug 2022` The menu that adds an article to a tab should add the root, not the article id.
  * `09 Aug 2022` use trusted names in @ and #[] processing.
  * `05 Aug 2022` Thanks @koonopek! Right clicking an id in the article info panel should pop up a menu with `Copy to Clipboard`.
