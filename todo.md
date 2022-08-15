@@ -39,6 +39,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * a permanent "trusted" tab, which contains all trusted users and cannot be modified or deleted.
 
 ## Done
+ * `15 Aug 2022` Fix issue 18, NPE when clicking reply when no event is selected.
  * `14 Aug 2022` Some way to use @ with raw pubkeys.
  * `14 Aug 2022` Protect against malformed tags (e.g. :OPENPGP:
  * `10 Aug 2022` The menu that adds an article to a tab should add the root, not the article id.
