@@ -1,4 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+ * Keep track of relay behavior.  Which one's ping, how many disconnects, how many bad messages, etc.  
  * Ability to mark a tab as permanent, and save all events in a special tab file (or just permanent event file) which is read in on startup. 
  * Ability to save an event, making it permanent.  Save in permanent-event file and read on startup.  
  * Sanity check the relay urls. No localhost, no malformed urls, etc. 
