@@ -3,7 +3,6 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * Keep track of relay behavior.  Which one's ping, how many disconnects, how many bad messages, etc.  
  * Ability to mark a tab as permanent, and save all events in a special tab file (or just permanent event file) which is read in on startup. 
  * Ability to save an event, making it permanent.  Save in permanent-event file and read on startup.  
- * Sanity check the relay urls. No localhost, no malformed urls, etc. 
  * Purge relays that have repeatedly failed connecting.
  * when using @<hex id> it would be good to differentiate between users and events.  Right now they are considered to be users, and profiles are added for them.  We could tell if they were events by looking in the event map.  Then we'd use e tags instead of p tags for them.
  * Saved events, in a 'saved' tab.  
@@ -45,6 +44,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * a permanent "trusted" tab, which contains all trusted users and cannot be modified or deleted.
 
 ## Done
+ * `16 Aug 2022` Sanity check the relay urls. No localhost, no malformed urls, etc. 
  * `15 Aug 2022` Fix issue 18, NPE when clicking reply when no event is selected.
  * `14 Aug 2022` Some way to use @ with raw pubkeys.
  * `14 Aug 2022` Protect against malformed tags (e.g. :OPENPGP:
