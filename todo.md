@@ -1,5 +1,4 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
- * Send pings to relays every 30s.
  * Keep track of relay behavior.  Which one's ping, how many disconnects, how many bad messages, etc.  
  * Ability to mark a tab as permanent, and save all events in a special tab file (or just permanent event file) which is read in on startup. 
  * Ability to save an event, making it permanent.  Save in permanent-event file and read on startup.  
@@ -44,6 +43,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * a permanent "trusted" tab, which contains all trusted users and cannot be modified or deleted.
 
 ## Done
+ * `17 Aug 2022` Send pings to relays every 30s.
  * `16 Aug 2022` Sanity check the relay urls. No localhost, no malformed urls, etc. 
  * `15 Aug 2022` Fix issue 18, NPE when clicking reply when no event is selected.
  * `14 Aug 2022` Some way to use @ with raw pubkeys.
