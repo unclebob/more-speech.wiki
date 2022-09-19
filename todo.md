@@ -45,6 +45,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * a permanent "trusted" tab, which contains all trusted users and cannot be modified or deleted.
 
 ## Done
+ * `19 Sep 2022` Added encrypted Direct Messages NIP-04.
  * `17 Aug 2022` Send pings to relays every 30s.
  * `16 Aug 2022` Sanity check the relay urls. No localhost, no malformed urls, etc. 
  * `15 Aug 2022` Fix issue 18, NPE when clicking reply when no event is selected.
