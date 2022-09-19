@@ -20,4 +20,11 @@
    * The Back and Forward buttons move you chronologically through the history of articles that you have viewed.
    * The Create button allows you to create and send a new message.
    * The Reply button allows you to reply to the current message in the article window.
+ * Encrypted Direct Messages
+   * Any message that begins with `D @xxx` will be send as an encrypted direct message to user `xxx`.  
+   * Direct messages are displayed in blue and have a 🚫 displayed in the header.
+   * When replying to a Direct Message more-speech will automatically add the `D @xxx` to your reply.
+   * Direct messages are threaded along with regular messages.  
+     * You can make a reply to a regular message a direct message by adding the `D  @xxx` at the beginning.
+     * You can make a reply to a direct message into a regular message by deleting the `D @xxx` at the beginning.
   
