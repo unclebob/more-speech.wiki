@@ -12,6 +12,14 @@
      * users trusted by people you trust are displayed as "someUser<-trustedUser"
      * You can trust a user by right clicking on an article that they wrote.
    * Click on an article to see the full text in the article window.
+   * Right click on an article to see a menu of options.
+     * *Get info...*
+     * Trust this author...
+     * Add author to tab
+     * Block author from tab
+     * Add article to tab
+     * Block article from tab
+     * DM author...
  * The Article Window
    * The fields in the article window can be hovered or clicked.
      * Citing: Clicking on this takes you to the cited article.  
