@@ -13,13 +13,13 @@
      * You can trust a user by right clicking on an article that they wrote.
    * Click on an article to see the full text in the article window.
    * Right click on an article to see a menu of options.
-     * __Get info...__
-     * Trust this author...
-     * Add author to tab
-     * Block author from tab
-     * Add article to tab
-     * Block article from tab
-     * DM author...
+     * __Get info...__ Show a window with the details of the event.
+     * __Trust this author...__ Provide a pet name for this author, and add him to your list of trusted authors. 
+     * __Add author to tab__ Add the authors messages to the tab selected in the submenu.  (Restarts app)
+     * __Block author from tab__ Blocks the authors messages from the tab selected in the submenu.  (Restarts app)
+     * __Add article to tab__ Add all articles in this thread to the tab selected from the submenu.  (Restarts app)
+     * __Block article from tab__ Blocks all articles in this thread from the tab selected from the submenu (Restarts app)
+     * __DM author...__ Open up an edit window preloaded with D @`<author>`.
  * The Article Window
    * The fields in the article window can be hovered or clicked.
      * Citing: Clicking on this takes you to the cited article.  
