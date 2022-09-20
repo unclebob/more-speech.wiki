@@ -13,7 +13,7 @@
      * You can trust a user by right clicking on an article that they wrote.
    * Click on an article to see the full text in the article window.
    * Right click on an article to see a menu of options.
-     * *Get info...*
+     * __Get info...__
      * Trust this author...
      * Add author to tab
      * Block author from tab
