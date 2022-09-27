@@ -1,5 +1,4 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
- * When reading in saved events the functions `load-events` and `events/add-event` strip off all but the first relay.  Fix this.
  * Add keyboard shortcuts.
  * Keep track of relay behavior.  Which one's ping, how many disconnects, how many bad messages, etc.  
  * Ability to mark a tab as permanent, and save all events in a special tab file (or just permanent event file) which is read in on startup. 
@@ -45,6 +44,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * a permanent "trusted" tab, which contains all trusted users and cannot be modified or deleted.
 
 ## Done
+ * `27 Sep 2022` When reading in saved events the functions `load-events` and `events/add-event` strip off all but the first relay.  Fix this.
  * `20 Sep 2022` Right click on article to send DM to author.
  * `20 Sep 2022` Add font-size to config.
  * `19 Sep 2022` Added encrypted Direct Messages NIP-04.
