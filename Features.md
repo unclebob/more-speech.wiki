@@ -36,5 +36,5 @@
      * You can make a reply to a regular message a direct message by adding the `D  @xxx` at the beginning.
      * You can make a reply to a direct message into a regular message by deleting the `D @xxx` at the beginning.
  * Proof of work.
-   * `config/proof-of-work-default` sets the default POW. POW is the amount of work required to set the `id` of a message to have `n` leading zeros.  This is proof to others that you did the work to make your message acceptable to them.  The current default is 16 but you can reduce it to zero if the delay when you hit send bothers you.
+   * `config/proof-of-work-default` sets the default POW. POW is the amount of work required to set the `id` of a message to have `n` leading zeros.  This is proof to others that you did the work to make your message acceptable to them.  The current default is 16 but you can reduce it to zero if the delay when you hit send bothers you.  But be aware that relays and clients may decide to enforce a POW in order to prevent spam.
   
