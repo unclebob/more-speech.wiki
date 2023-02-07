@@ -1,11 +1,11 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+ * Design the UI for kind 7 "Like" and then implement.  
+ * Permanently connected relays should restart if they close.  Probably a retry algorithm that backs off over time.
+ * Relays read status can be read-all, read-trusted, read-web-of-trust, no-read.  
+ * Relays connected status can be permanent or hourly.  Hourly relays are read once per hour, since the previous hour until now, unless their read status is no-read.  They are closed five minutes after reading begins or after EOSE.
+ * Events from trusted users may suggest relays.  Those relays should be set to read-trusted and hourly.
  * Add keyboard shortcuts.
- * Keep track of relay behavior.  Which one's ping, how many disconnects, how many bad messages, etc.  
- * Ability to mark a tab as permanent, and save all events in a special tab file (or just permanent event file) which is read in on startup. 
- * Ability to save an event, making it permanent.  Save in permanent-event file and read on startup.  
- * Purge relays that have repeatedly failed connecting.
  * when using @<hex id> it would be good to differentiate between users and events.  Right now they are considered to be users, and profiles are added for them.  We could tell if they were events by looking in the event map.  Then we'd use e tags instead of p tags for them.
- * Saved events, in a 'saved' tab.  
  * Implement un-trust.
  * Show list of trusted users.
  * Move other config variables to user-configuration: e.g. days-to-read.
@@ -14,20 +14,12 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * Add regular expression matching to the `selected` and `blocked` sections of tabs.  The regular expression should be applied to the profile name of the sending user.  (e.g. #"tostr_.*")
  * Allow selection and copy in `get info` window when right clicking an article in the article tree.
  * Add search in article tree window.
- * Attempt to reopen relays when they close or issue errors.  Disable them after 3 retries and don't allow messages to be sent to them.  
  * Allow formatting of articles using markdown.
  * Search function searches profiles, messages, subjects, nicknames, pubkeys, ids, tags, etc.  
- * When a relay closes, note it in the relays structure, and attempt to reopen.
  * Make "include-reply" an option of some kind.
  * Reformat the article info panel, and allow it to resize without killing the fields if they get too small.
- * Print out/pop up envelope errors like "NOTICE" and "EOSE", etc.  
- * Design the UI for kind 7 "Like" and then implement.  
  * Need to show tab filters using nicknames and event abbreviations, probably by right clicking the tab and selecting `info` or something.
  * Open whole thread instead of one folder at a time.  At least an option.
- * Allow users to click on R and W checkboxes for relays.  Manual restart to activate those changes.
- * When relay RW flags are changed, automatically close and reopen that relay.
- * When relays are added, display them.
- * We'll probably need a way to prune the `read-event-ids` list after awhile...
  * Right click on Author in the article window, to add the author to the `:selected` or `:blocked` field of a tab.  This is probably some kind of hierarchical menu, or maybe a dialog box.
  * Right click on the id of an article in the article window to add the article id to the :selected or :blocked field of a tab.  Put up a warning if the article is not at the root of a thread; but allow it if the user clicks OK. 
  * Are there other queries that could be built into tabs?
