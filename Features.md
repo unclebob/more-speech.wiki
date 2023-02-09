@@ -25,6 +25,8 @@
      * Citing: Clicking on this takes you to the cited article.  
      * Root: Clicking on this takes you to the root of the thread.
      * Relays: Hovering on this shows all the relays this article was received from. 
+     * Reactions: Hovering will show who reacted and how.
+     * Up and Down arrows at far left are for liking or not-liking an article.
    * The Back and Forward buttons move you chronologically through the history of articles that you have viewed.
    * The Create button allows you to create and send a new message.
    * The Reply button allows you to reply to the current message in the article window.
