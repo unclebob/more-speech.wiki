@@ -1,5 +1,4 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
- * Permanently connected relays should restart if they close.  Probably a retry algorithm that backs off over time.
  * Relays connected status can be permanent or hourly.  Hourly relays are read once per hour, since the previous hour until now, unless their read status is no-read.  They are closed five minutes after reading begins or after EOSE.
  * Events from trusted users may suggest relays.  Those relays should be set to read-trusted and hourly.
  * Add keyboard shortcuts.
@@ -34,6 +33,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * a permanent "trusted" tab, which contains all trusted users and cannot be modified or deleted.
 
 ## Done
+ * `10 Feb 2023` Permanently connected relays should restart if they close.  Probably a retry algorithm that backs off over time.
  * `10 Feb 2023` Relays read status can be read-all, read-trusted, read-web-of-trust, no-read.  
  * `09 Feb 2023` Design the UI for kind 7 "Reactions" and then implement.  
  * `27 Sep 2022` When reading in saved events the functions `load-events` and `events/add-event` strip off all but the first relay.  Fix this.
