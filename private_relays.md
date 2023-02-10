@@ -11,7 +11,7 @@ This file describes all the nostr relays you want to read from and write to.  He
 	
 You don't need this many relays.  Or, you may want more.  I think the format is pretty self-explanatory.  I strongly recommend paid relays such as nost.eden.land.  You can pay with sats.
 
- * if `:read` is `:read-all` then `more-speech` will start reading all events from this relay.  
+ * if `:read` is `:read-all` then `more-speech` will start reading all events from this relay.  It will also read old contact lists from this relay.
  * if `:read` is `:read-trusted` then `more-speech` will start reading events from this relay authored by the contacts you have trusted.
  * if `:read` is `:read-web-of-trust` then `more-speech` will start reading events from this relay authored by the contacts you have trusted and the contacts that _they_ have trusted.
  * if `:read` is `:read-none` then `more-speech` will not read events from this relay.
