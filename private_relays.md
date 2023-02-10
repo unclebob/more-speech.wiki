@@ -6,7 +6,7 @@ This file describes all the nostr relays you want to read from and write to.  He
 	  "wss://nostr-pub.wellorder.net"        {:read :read-trusted  :write true}
 	  "wss://wlvs.space"                     {:read :read-none  :write true}
 	  "wss://relay.damus.io"                 {:read :read-all  :write false}
-          "wss://relay.thes.ai"                  {:read :read-web-of-trust :write true}
+	  "wss://relay.thes.ai"                  {:read :read-web-of-trust :write true}
 	}
 	
 You don't need this many relays.  Or, you may want more.  I think the format is pretty self-explanatory.  I strongly recommend paid relays such as nost.eden.land.  You can pay with sats.
