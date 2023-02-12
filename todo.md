@@ -1,4 +1,8 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+ * Database cleanup.
+  * A configuration parameter `days-to-keep` should specify how long events should be kept in the database.  An hourly process should evict events older than that.  
+  * Profiles should be stamped with the time of their reception.  Profiles older than `keep-profiles-for-days` should be evicted on an hourly basis.
+  * Contact lists for evicted profiles should also be evicted.
  * Relays connected status can be permanent or hourly.  Hourly relays are read once per hour, since the previous hour until now, unless their read status is no-read.  They are closed five minutes after reading begins or after EOSE.
  * Events from trusted users may suggest relays.  Those relays should be set to read-trusted and hourly.
  * Add keyboard shortcuts.
