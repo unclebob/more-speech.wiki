@@ -1,4 +1,6 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+ * Only put roots in the article tree. When opened, open the whole thread.  Any unread message in the thread makes the root bold.
+ * Allow a hot key to open a thread.
  * Pull contacts in batches by walking backwards in time by an hour or so.  This will prevent the flooding of kind:3 messages and prevent massive event backlogs that slow everything down.
  * Database cleanup.
    * A configuration parameter `days-to-keep` should specify how long events should be kept in the database.  An hourly process should evict events older than that.  
