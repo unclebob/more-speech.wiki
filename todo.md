@@ -1,7 +1,6 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
  * Only load contacts at startup if there are no contacts already?
  * Use the backlog count to throttle the contact-list loading at startup.
- * Use the backlog count to throttle the database loading at startup.
  * Implement NIP-05 and use nostrplebs.com.
  * When a relay reconnects, request events since the last time an event was successfully received.
  * Only put roots in the article tree. When opened, open the whole thread.  Any unread message in the thread makes the root bold.
@@ -45,6 +44,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * a permanent "trusted" tab, which contains all trusted users and cannot be modified or deleted.
 
 ## Done
+ * `13 Feb 2023` Use the backlog count to throttle the database loading at startup.
  * `10 Feb 2023` Permanently connected relays should restart if they close.  Probably a retry algorithm that backs off over time.
  * `10 Feb 2023` Relays read status can be read-all, read-trusted, read-web-of-trust, no-read.  
  * `09 Feb 2023` Design the UI for kind 7 "Reactions" and then implement.  
