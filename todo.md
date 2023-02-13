@@ -1,4 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+ * Implement NIP-05 and use nostrplebs.com.
  * When a relay reconnects, request events since the last time an event was successfully received.
  * Only put roots in the article tree. When opened, open the whole thread.  Any unread message in the thread makes the root bold.
  * Allow a hot key to open a thread.
