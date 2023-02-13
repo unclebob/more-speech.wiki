@@ -1,4 +1,7 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+ * Only load contacts at startup if there are no contacts already?
+ * Use the backlog count to throttle the contact-list loading at startup.
+ * Use the backlog count to throttle the database loading at startup.
  * Implement NIP-05 and use nostrplebs.com.
  * When a relay reconnects, request events since the last time an event was successfully received.
  * Only put roots in the article tree. When opened, open the whole thread.  Any unread message in the thread makes the root bold.
