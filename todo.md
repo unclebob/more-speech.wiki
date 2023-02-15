@@ -1,4 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+ * Name the recipient of a DM if we sent it.
  * At startup, read in events that have been read going back N days.  
  * At startup, read in events from web of trust before reading in everything.  
  * Only load contacts at startup if there are no contacts already?
