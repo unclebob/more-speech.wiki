@@ -1,6 +1,4 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
- * Name the recipient of a DM if we sent it.
- * At startup, read in events that have been read going back N days.  
  * At startup, read in events from web of trust before reading in everything.  
  * Only load contacts at startup if there are no contacts already?
  * Use the backlog count to throttle the contact-list loading at startup.
@@ -47,6 +45,9 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * a permanent "trusted" tab, which contains all trusted users and cannot be modified or deleted.
 
 ## Done
+ * `16 Feb 2023` Click on @<hex> in article window will select that article.
+ * `15 Feb 2023` At startup, read in events that have been read going back N days.  
+ * `15 Feb 2023` Name the recipient of a DM if we sent it.
  * `13 Feb 2023` Use the backlog count to throttle the database loading at startup.
  * `10 Feb 2023` Permanently connected relays should restart if they close.  Probably a retry algorithm that backs off over time.
  * `10 Feb 2023` Relays read status can be read-all, read-trusted, read-web-of-trust, no-read.  
