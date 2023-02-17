@@ -1,5 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
- * Don't restart when adding users/events to tabs.  Just pull the events from the DB and load them into the selected tab.
+ * Deleting tabs breaks the index in the user-data in the jlabel tab name.  
  * At startup, read in events from web of trust before reading in everything.  
  * Only load contacts at startup if there are no contacts already?
  * Use the backlog count to throttle the contact-list loading at startup.
@@ -46,6 +46,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * a permanent "trusted" tab, which contains all trusted users and cannot be modified or deleted.
 
 ## Done
+ * `17 Feb 2023` Don't restart when adding users/events to tabs.  Just pull the events from the DB and load them into the selected tab.
  * `16 Feb 2023` Click on @<hex> in article window will select that article.
  * `15 Feb 2023` At startup, read in events that have been read going back N days.  
  * `15 Feb 2023` Name the recipient of a DM if we sent it.
