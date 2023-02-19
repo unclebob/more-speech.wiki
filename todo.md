@@ -1,5 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
- * Deleting tabs breaks the index in the user-data in the jlabel tab name.  
+ * Don't allow relays to retry once we have explicitly closed them.
  * At startup, read in events from web of trust before reading in everything.  
  * Only load contacts at startup if there are no contacts already?
  * Use the backlog count to throttle the contact-list loading at startup.
@@ -40,12 +40,12 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * The threading in the header tree needs rethinking.  Probably we want to restrict events to no more than two appearances in the tree.  One at the leaf of the tree (without the folder icon) and if it is a reply, then once in the thread of the root of that reply.   Right now events appear at every level within the reply chain.  (let the reader understand.)
 
 ## Bugs
- * Tab menu actions that relaunch will crash if done while messages are being read in from files.  (I think).   
 
 ## Ideas to Ponder
  * a permanent "trusted" tab, which contains all trusted users and cannot be modified or deleted.
 
 ## Done
+ * `19 Feb 2023 `FIXED--Deleting tabs breaks the index in the user-data in the jlabel tab name.  
  * `17 Feb 2023` Don't restart when adding users/events to tabs.  Just pull the events from the DB and load them into the selected tab.
  * `16 Feb 2023` Click on @<hex> in article window will select that article.
  * `15 Feb 2023` At startup, read in events that have been read going back N days.  
