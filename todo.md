@@ -40,6 +40,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * The threading in the header tree needs rethinking.  Probably we want to restrict events to no more than two appearances in the tree.  One at the leaf of the tree (without the folder icon) and if it is a reply, then once in the thread of the root of that reply.   Right now events appear at every level within the reply chain.  (let the reader understand.)
 
 ## Bugs
+ * Add Article to Tab does not seem to build the tree structure of articles.  
 
 ## Ideas to Ponder
  * a permanent "trusted" tab, which contains all trusted users and cannot be modified or deleted.
