@@ -23,7 +23,6 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * In `article-tree/should-add-event?` explicit selection of an event should override generic blocking of an event.  e.g. if some id is specifically selected, then a regular expression match should not block it.
  * Add regular expression matching to the `selected` and `blocked` sections of tabs.  The regular expression should be applied to the profile name of the sending user.  (e.g. #"tostr_.*")
  * Allow selection and copy in `get info` window when right clicking an article in the article tree.
- * Add search in article tree window.
  * Allow formatting of articles using markdown.
  * Search function searches profiles, messages, subjects, nicknames, pubkeys, ids, tags, etc.  
  * Make "include-reply" an option of some kind.
@@ -46,7 +45,8 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * a permanent "trusted" tab, which contains all trusted users and cannot be modified or deleted.
 
 ## Done
- * `19 Feb 2023 `FIXED--Deleting tabs breaks the index in the user-data in the jlabel tab name.  
+ * `21 Feb 2023` Add search in article tree window.
+ * `19 Feb 2023` FIXED--Deleting tabs breaks the index in the user-data in the jlabel tab name.  
  * `17 Feb 2023` Don't restart when adding users/events to tabs.  Just pull the events from the DB and load them into the selected tab.
  * `16 Feb 2023` Click on @<hex> in article window will select that article.
  * `15 Feb 2023` At startup, read in events that have been read going back N days.  
