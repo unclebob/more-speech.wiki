@@ -23,6 +23,7 @@
    * The Search Bar
      * Allows you to search through all the articles in the current tab.
      * Type your search query and hit return.  You should see the search status incrementing.
+     * Use the ⬆ and ⬇ buttons to move to the next or previous search result.
      * Queries can be:
         * Plain text that will be matched anywhere in the article, subject, or author name.
         * Regular expressions of the form `#"<some java regular expression>"` 
