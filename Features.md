@@ -20,6 +20,15 @@
      * __Add article to tab__ Add all articles in this thread to the tab selected from the submenu.  (Restarts app)
      * __Block article from tab__ Blocks all articles in this thread from the tab selected from the submenu (Restarts app)
      * __DM author...__ Open up an edit window preloaded with D @`<author>`.
+   * The Search Bar
+     * Allows you to search through all the articles in the current tab.
+     * Type your search query and hit return.  You should see the search status incrementing.
+     * Queries can be:
+        * Plain text that will be matched anywhere in the article, subject, or author name.
+        * Regular expressions of the form `#"<some java regular expression>"` 
+        * A 64 digit hex number will match any article id, or any user id, anywhere in the article, including the citings.
+        * A user name or pet name will match any text in the article and also the corresponding id including citings.  So if you search for `unclebobmartin` you will see all my articles, and all articles that mention me.
+        * A valid `npub` works as well as a 64 digit hex number.
  * The Article Window
    * The fields in the article window can be hovered or clicked.
      * Citing: Clicking on this takes you to the cited article.  
