@@ -1,4 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+ * Hover over @ links and pop up information about the referent.  e.g. profile or content summary.
  * Periodically check relays that have .outputClosed, and reconnect them.
  * Don't allow relays to retry once we have explicitly closed them.
  * At startup, read in events from web of trust before reading in everything.  
