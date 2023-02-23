@@ -1,5 +1,5 @@
 # `more-speech`
-<img width="1373" alt="image" src="https://user-images.githubusercontent.com/36901/170776025-a47bae6e-0e84-4635-ace8-4df91986d61a.png">
+<img width="1373" alt="image" src="nostr.build/i/nostr.build_77ecc566ac8c7303ae787862f1c12ba3adfdc65f2d032d84ca37aff4433e3b91.jpg">
 
 ## Topics of Interest
  * [[Getting Started|getting_started]]
