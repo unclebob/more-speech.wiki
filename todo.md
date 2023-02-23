@@ -1,6 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
  * Hover over @ links and pop up information about the referent.  e.g. profile or content summary.
- * Periodically check relays that have .outputClosed, and reconnect them.
  * Don't allow relays to retry once we have explicitly closed them.
  * At startup, read in events from web of trust before reading in everything.  
  * Only load contacts at startup if there are no contacts already?
@@ -47,6 +46,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * a permanent "trusted" tab, which contains all trusted users and cannot be modified or deleted.
 
 ## Done
+ * `23 Feb 2023` Periodically check relays that have .outputClosed, and reconnect them.
  * `21 Feb 2023` Add search in article tree window.
  * `19 Feb 2023` FIXED--Deleting tabs breaks the index in the user-data in the jlabel tab name.  
  * `17 Feb 2023` Don't restart when adding users/events to tabs.  Just pull the events from the DB and load them into the selected tab.
