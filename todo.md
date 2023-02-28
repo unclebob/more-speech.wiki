@@ -1,4 +1,6 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+ * Implement NIP 65 Relay Metadata (kind 10002).
+ * Allow @npubs.
  * Hover over @ links and pop up information about the referent.  e.g. profile or content summary.
  * Don't allow relays to retry once we have explicitly closed them.
  * At startup, read in events from web of trust before reading in everything.  
