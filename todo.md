@@ -1,13 +1,10 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
  * Implement NIP 65 Relay Metadata (kind 10002).
- * Allow @npubs.
  * Hover over @ links and pop up information about the referent.  e.g. profile or content summary.
- * Don't allow relays to retry once we have explicitly closed them.
  * At startup, read in events from web of trust before reading in everything.  
  * Only load contacts at startup if there are no contacts already?
  * Use the backlog count to throttle the contact-list loading at startup.
  * Implement NIP-05 and use nostrplebs.com.
- * When a relay reconnects, request events since the last time an event was successfully received.
  * Only put roots in the article tree. When opened, open the whole thread.  Any unread message in the thread makes the root bold.
  * Allow a hot key to open a thread.
  * Pull contacts in batches by walking backwards in time by an hour or so.  This will prevent the flooding of kind:3 messages and prevent massive event backlogs that slow everything down.
@@ -48,6 +45,10 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * a permanent "trusted" tab, which contains all trusted users and cannot be modified or deleted.
 
 ## Done
+ * `02 Mar 2023` 
+    * Allow @npubs.
+    * When a relay reconnects, request events since the last time an event was successfully received.
+    * Don't allow relays to retry once we have explicitly closed them.
  * `23 Feb 2023` Periodically check relays that have .outputClosed, and reconnect them.
  * `21 Feb 2023` Add search in article tree window.
  * `19 Feb 2023` FIXED--Deleting tabs breaks the index in the user-data in the jlabel tab name.  
