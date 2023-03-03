@@ -15,7 +15,6 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * Relays connected status can be permanent or hourly.  Hourly relays are read once per hour, since the previous hour until now, unless their read status is no-read.  They are closed five minutes after reading begins or after EOSE.
  * Events from trusted users may suggest relays.  Those relays should be set to read-trusted and hourly.
  * Add keyboard shortcuts.
- * when using @<hex id> it would be good to differentiate between users and events.  Right now they are considered to be users, and profiles are added for them.  We could tell if they were events by looking in the event map.  Then we'd use e tags instead of p tags for them.
  * Implement un-trust.
  * Show list of trusted users.
  * Move other config variables to user-configuration: e.g. days-to-read.
@@ -45,6 +44,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * a permanent "trusted" tab, which contains all trusted users and cannot be modified or deleted.
 
 ## Done
+ * `02 Mar 2023` when using @<hex id> it would be good to differentiate between users and events.  Right now they are considered to be users, and profiles are added for them.  We could tell if they were events by looking in the event map.  Then we'd use e tags instead of p tags for them.
  * `02 Mar 2023` 
     * Allow @npubs.
     * When a relay reconnects, request events since the last time an event was successfully received.
