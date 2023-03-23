@@ -3,8 +3,6 @@
 ## (option 1) Download jar file
 https://www.dropbox.com/s/cpybfjjnfr548ti/more-speech-0.1.0-SNAPSHOT-standalone.jar?dl=0
 
-Type `java -jar more-speech-0.1.0-SNAPSHOT-standalone.jar`
-
 ## (optional) Cloning this repository.
  * You will need Clojure and Leiningen.  
  * Edit the `project.clj` file.  Find the `:java-cmd` line and change the path to your Java 17 implementation.  You may be able to delete this line if you have java17 normally installed.
@@ -12,9 +10,9 @@ Type `java -jar more-speech-0.1.0-SNAPSHOT-standalone.jar`
  * To run the tests with an auto-runner: `lein spec -a`
 
 ## Setup
-The first step is to download the application.  You can do that by cloning this repository.
-
-The next step is to run the application.  If you cloned the repository, and you can do that with `lein run`. 
+To run the application.  
+ * If you cloned the repository, and you can do that with `lein run`. 
+ * If you downloaded the jar file type `java -jar more-speech-0.1.0-SNAPSHOT-standalone.jar`
 
 The first time you run the application it will do **most** of the setup for you.  The main window will pop up, and if you click the `all` tab you'll see some messages.  `more-speech` has generated a private and public key for you, and given you a temporary user name.  I recommend you quit now and edit `private/keys` file to put a better name into your profile.  If you like you can add the `about` and `picture` too.  And if you already have public and private keys from some other source, you can replace the automatically generated ones.
  
