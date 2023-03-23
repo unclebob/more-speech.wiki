@@ -1,7 +1,7 @@
 # Getting Started
 
 ## (option 1) Download jar file
-https://www.dropbox.com/s/cpybfjjnfr548ti/more-speech-0.1.0-SNAPSHOT-standalone.jar?dl=0
+https://www.dropbox.com/s/cpybfjjnfr548ti/more-speech-0.1.0-SNAPSHOT-standalone.jar?dl=0<br>
 Type `java -jar more-speech-0.1.0-SNAPSHOT-standalone.jar`
 
 ## (optional) Cloning this repository.
