@@ -16,7 +16,7 @@ To run the application.
 
 The first time you run the application it will do **most** of the setup for you.  The main window will pop up, and if you click the `all` tab you'll see some messages begin to fill in.  `More-speech` has generated a private and public key for you, and given you a temporary user name.  `More-speech` has also given you two tabs.  The 'all' tab displays all the messages it is receiving on the connected relays.  The 'follow' tab  follows _me_ (`unclebobmartin`) and will show every message that I post, and every message that others post that reference me.  (e.g. replies to my messages).  You'll be able to add more people to this tab using the popup menus on articles.   
 
-Select the `Manage->Stats...` menu and notice that the `Backlog` is probably in the thousands.  That's because `more-speech` has requested a lot of information from the nostr relays, and is trying desperately to crank through it all.  Be patient.  Wait for the backlog to drop to zero.  After that, things will get better.
+Select the `Manage->Stats...` menu and notice that the `Backlog` is probably in the thousands.  That's because `more-speech` has requested a lot of information from the nostr relays, and is trying desperately to crank through them all.  Be patient.  Wait for the backlog to drop to zero.  After that, things will get better.
 
 While you are waiting I recommend that you invoke the `Manage->Profile...` menu and fix up your name.  If you like you can add the `about` and `picture` too.  You can research the other fields later.  And if you already have public and private keys from some other source, you can replace the automatically generated ones by entering the private key, in hex or nsec format, in the appropriate field.
 
