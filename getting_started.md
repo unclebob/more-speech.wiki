@@ -14,14 +14,18 @@ To run the application.
  * If you cloned the repository, and you can do that with `lein run`. 
  * If you downloaded the jar file type `java -jar more-speech-0.1.0-SNAPSHOT-standalone.jar`
 
-The first time you run the application it will do **most** of the setup for you.  The main window will pop up, and if you click the `all` tab you'll see some messages.  `more-speech` has generated a private and public key for you, and given you a temporary user name.  I recommend you quit now and edit `private/keys` file to put a better name into your profile.  If you like you can add the `about` and `picture` too.  And if you already have public and private keys from some other source, you can replace the automatically generated ones.
- 
-There should now be several files in the `private` directory.  You may wish to edit some of them.
+The first time you run the application it will do **most** of the setup for you.  The main window will pop up, and if you click the `all` tab you'll see some messages begin to fill in.  `More-speech` has generated a private and public key for you, and given you a temporary user name.  `More-speech` has also given you two tabs.  The 'all' tab displays all the messages it is receiving on the connected relays.  The 'follow' tab  follows _me_ (`unclebobmartin`) and will show every message that I post, and every message that others post that reference me.  (e.g. replies to my messages).  You'll be able to add more people to this tab using the popup menus on articles.   
 
- * [[private/keys|private_keys]] Your personal profile.
+Select the `Manage->Stats...` menu and notice that the `Backlog` is probably in the thousands.  That's because `more-speech` has requested a lot of information from the nostr relays, and is trying desperately to crank through it all.  Be patient.  Wait for the backlog to drop to zero.  After that, things will get better.
+
+While you are waiting I recommend that you invoke the `Manage->Profile...` menu and fix up your name.  If you like you can add the `about` and `picture` too.  You can research the other fields later.  And if you already have public and private keys from some other source, you can replace the automatically generated ones by entering the private key, in hex or nsec format, in the appropriate field.
+
+Once you quit the app you will find several files in the `private` directory.  You may wish to edit some of them.
+
+ * [[private/keys|private_keys]] Your personal profile.  This is better changed by using the `Manage->Profile...` menu.  But if you have trouble with that menu, you can make changes here.
  * [[private/user-configuration|user_configuration]] Configuration variables allowing you to control more-speech behavior.
- * [[private/relays|private_relays]] The nostr relays you read from and write to.
- * [[private/tabs-list|private_tabs]] The tabs you want, and the filters they employ.
+ * [[private/relays|private_relays]] The nostr relays you read from and write to.  This is better changed by using the `Manage->Relays...` menu.  But if you must you can make changes here.
+ * [[private/tabs-list|private_tabs]] The tabs you want, and the filters they employ.  Many of the changes you may want to make to this file can be made by using the popup menus on articles or on the tabs themselves.  But if you must you can also edit things in this file. 
  * `private/migration` Contains the migration level (version number) of the data files.  _Don't touch!_
 
-The next thing you'll want to do is find a good paid relay like eden.nostr.land, pay the fee (small) and add it to your relays file with :read-all.  You'll get a lot of events, but not a lot of spam.  After that you can start interacting with folks pretty easily.  You'll eventually want to add more relays and more trusted contacts and more tabs. 
+The next thing you'll want to do is [find one or more](https://thebitcoinmanual.com/articles/paid-nostr-relay/) of the many _paid_ relays like eden.nostr.land and atlas.nostr.land.  Pay the small fee and add it to your relays with :read-all by invoking the `Manage->Relays...` menu.  You'll get a lot of events, but not a lot of spam.  After that you can start interacting with folks pretty easily.  You'll eventually want to add more relays and more trusted contacts and more tabs. 
