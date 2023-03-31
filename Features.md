@@ -1,4 +1,12 @@
- * The relay scrolling window doesn't do much right now.
+ * The Manage menu at the top left contains several comands.
+   * `Relays...`  Use this command to add, delete, and modify relays.  Relays can be configured to:
+      * `:read-all` Read every message from that relay.
+      * `:read-none` Read no messages from that relay.
+      * `:read-trusted` Read every message from that relay that was authored by, or mentions, you or an author that you trust.
+      * `:read-web-of-trust` Read every message from that relay that was authored by, or mentioned by you, an author that you trust, or an author trusted by an author that you trust.  The web is limited to about a thousand authors.
+   * `Stats...`  See the current real-time statistics, including the backlog, and the number of messages.
+   * `Users...`  Not implemented yet.
+   * `Profile...`  Manage your profile.  Things like your name, picture, about-string, zap address, internet id, and your private key.
  * The tabs at the top are filters.  
    * Each tab shows a different selection of messages.  
    * You can add/remove users and message threads from tabs by right clicking on articles.
