@@ -4,6 +4,7 @@
       * `:read-none` Read no messages from that relay.
       * `:read-trusted` Read every message from that relay that was authored by, or mentions, you or an author that you trust.
       * `:read-web-of-trust` Read every message from that relay that was authored by, or mentioned by you, an author that you trust, or an author trusted by an author that you trust.  The web is limited to about a thousand authors.
+      * Write {`true` or `false`} depending on whether you want messages to be written to that relay or not.
    * `Stats...`  See the current real-time statistics, including the backlog, and the number of messages.
    * `Users...`  Not implemented yet.
    * `Profile...`  Manage your profile.  Things like your name, picture, about-string, zap address, internet id, and your private key.
