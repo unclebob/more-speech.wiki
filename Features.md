@@ -6,7 +6,14 @@
       * `:read-web-of-trust` Read every message from that relay that was authored by, or mentioned by you, an author that you trust, or an author trusted by an author that you trust.  The web is limited to about a thousand authors.
       * Write {`true` or `false`} depending on whether you want messages to be written to that relay or not.
    * `Stats...`  See the current real-time statistics, including the backlog, and the number of messages.
-   * `Users...`  Not implemented yet.
+   * `Users...` Brings up a dialog with two scrolling panes, two buttons, and two radio buttons.
+     * The pane on the left lists all your trusted authors.
+     * The pane on the right lists authors selected by the two radio buttons.
+       * `Recent users` selects all users who have sent a message in the last 24 hours.
+       * `Web of trust` selects all users trusted by those whom you trust.
+     * `<-Trust` moves the author selected in the right pane into the trusted pane on the left.  This authors will be added to your trusted contacts, and those whom they trust will be added to your web of trust.  They are not added to any tab other than the `All` tab.  
+     * `Untrust->` moves the trusted author selected in the left pane to the right pane.  The author is removed from your contacts and your web of trust.  The author is not removed from any tabs.
+     * You can right click on any author to bring up a menu that will add that author to a tab, or show information about the author.
    * `Profile...`  Manage your profile.  Things like your name, picture, about-string, zap address, internet id, and your private key.
  * The tabs at the top are filters.  
    * Each tab shows a different selection of messages.  
