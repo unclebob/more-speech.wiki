@@ -6,7 +6,7 @@
       * `:read-web-of-trust` Read every message from that relay that was authored by, or mentioned by you, an author that you trust, or an author trusted by an author that you trust.  The web is limited to about a thousand authors.
       * Write {`true` or `false`} depending on whether you want messages to be written to that relay or not.
    * `Stats...`  See the current real-time statistics, including the backlog, and the number of messages.
-   * `Users...` Brings up a dialog with two scrolling panes, two buttons, and two radio buttons.
+   * `Users...` Brings up a dialog with two scrolling panes, two buttons, and two radio buttons.  _(This may take a moment, so be patient.)_
      * The pane on the left lists all your trusted authors.
      * The pane on the right lists authors selected by the two radio buttons.
        * `Recent users` selects all users who have sent a message in the last 24 hours.
