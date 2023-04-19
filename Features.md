@@ -65,4 +65,14 @@
      * You can make a reply to a direct message into a regular message by deleting the `D @xxx` at the beginning.
  * Proof of work.
    * `config/proof-of-work-default` sets the default POW. POW is the amount of work required to set the `id` of a message to have `n` leading zeros.  This is proof to others that you did the work to make your message acceptable to them.  The current default is 16 but you can reduce it to zero if the delay when you hit send bothers you.  But be aware that relays and clients may decide to enforce a POW in order to prevent spam.
+ * **Database Management**
+    * The database is stored in the `prod-db` directory.  
+    * Every month or so you should check the size of database with something like `du -sk *`
+    * If you think you'd like to shrink it down you should:
+      * Quit `more-speech`
+      * Run `more-speech` with a command line argument: `compress`
+        * e.g. `java -jar more-speech.jar compress`
+    * This will decant only the last 90 days worth of data into a new database.
+    * Then it will rename the old database to `prod-db-old` and the new one to `prod-db`
+    * Then you can restart `more-speech` as usual. 
   
