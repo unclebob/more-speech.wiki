@@ -1,4 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+ * Implement `nostr:note1 bech32 references to article ids.
  * Should PoW be done in a future so that the UI does not pause?
  * Implement NIP 65 Relay Metadata (kind 10002).
  * Hover over @ links and pop up information about the referent.  e.g. profile or content summary.
