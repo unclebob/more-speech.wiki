@@ -17,43 +17,43 @@
    * `Profile...`  Manage your profile.  Things like your name, picture, about-string, zap address, internet id, and your private key.
  * The tabs at the top are filters.  
    * Each tab shows a different selection of messages.  
-   * You can add/remove users and message threads from tabs by right clicking on articles.
+   * You can add/remove users and message threads from tabs by right clicking on notess.
    *  You can also rename and delete tabs by right clicking on the tabs themselves.
- * The scrolling list of articles within the selected tab display authors, dates, and subjects.
-   * Folder icons indicate that the article is part of a reply thread.
-     * Click on the folder to see the previous article in the thread.
+ * The scrolling list of notes within the selected tab display authors, dates, and subjects.
+   * Folder icons indicate that the note is part of a reply thread.
+     * Click on the folder to see the previous note in the thread.
    * A ^ indicates that this is a reply to a previous note.
    * A number indicates the number of "reactions" (likes or dislikes).
    * Names in parentheses are users you have not trusted yet.
      * Untrusted users are displayed with profile names that _they_ choose.
      * Trusted users have names that you choose for them.
      * users trusted by people you trust are displayed as "someUser<-trustedUser"
-     * You can trust a user by right clicking on an article that they wrote.
+     * You can trust a user by right clicking on an note that they wrote.
    * A 🚫 indicates a private direct message.  (See __Encrypted Direct Messages__ below).
    * A ❗indicates you have sent zaps to that author for that event.  (See __Zaps__ below.)
-   * Click on an article to see the full text in the article window.
-   * Right click on an article to see a menu of options.
+   * Click on an note to see the full text in the note window.
+   * Right click on an note to see a menu of options.
      * __Get info...__ Show a window with the details of the event.
      * __Trust this author...__ Provide a pet name for this author, and add him to your list of trusted authors. 
      * __Add author to tab__ Add the authors messages to the tab selected in the submenu.  (Restarts app)
      * __Block author from tab__ Blocks the authors messages from the tab selected in the submenu.  (Restarts app)
-     * __Add article to tab__ Add all articles in this thread to the tab selected from the submenu.  (Restarts app)
-     * __Block article from tab__ Blocks all articles in this thread from the tab selected from the submenu (Restarts app)
+     * __Add note to tab__ Add all notes in this thread to the tab selected from the submenu.  (Restarts app)
+     * __Block note from tab__ Blocks all notes in this thread from the tab selected from the submenu (Restarts app)
      * __DM author...__ Open up an edit window preloaded with D @`<author>`.
      * __Zap author...__ Send the author a Lightning payment (a zap!).
        * (See __Zaps__ below)
    * The Search Bar
-     * Allows you to search through all the articles in the current tab.
+     * Allows you to search through all the notes in the current tab.
      * Type your search query and hit return.  You should see the search status incrementing.
      * Use the ⬆ and ⬇ buttons to move to the next or previous search result.
      * Queries can be:
-        * Plain text that will be matched anywhere in the article, subject, or author name.
+        * Plain text that will be matched anywhere in the note, subject, or author name.
         * Regular expressions of the form `#"<some java regular expression>"` 
-        * A 64 digit hex number will match any article id, or any user id, anywhere in the article, including the citings.
-        * A user name or pet name will match any text in the article and also the corresponding id including citings.  So if you search for `unclebobmartin` you will see all my articles, and all articles that mention me.
+        * A 64 digit hex number will match any note id, or any user id, anywhere in the note, including the citings.
+        * A user name or pet name will match any text in the note and also the corresponding id including citings.  So if you search for `unclebobmartin` you will see all my note, and all notes that mention me.
         * A valid `npub` works as well as a 64 digit hex number.
- * The Article Window
-   * The fields in the article window can be hovered or clicked.
+ * The Note Window
+   * The fields in the note window can be hovered or clicked.
      * Author: Clicking brings up a menu
        * Copy <hex>, copies the hex id of the user to the clipboard.
        * Copy <npub...>, copies the `npub` format of the user's id to the clipboard.
@@ -69,15 +69,15 @@
          * Then the buttons will disappear so that you don't send more than one reaction. 
      * Created at: The time that the event was created (not received).  
      * Reply to: The id/name of the author of the note that this note is a reply to.  Clicking on the id/name will pop up a menu similar to the author menu.
-     * Relays: Hovering on this shows all the relays this article was received from. 
+     * Relays: Hovering on this shows all the relays this note was received from. 
      * id: The id of the note.  Right clicking will allow you to copy that id to the clipboard.
-     * Citing: Clicking on this takes you to the cited article.
+     * Citing: Clicking on this takes you to the cited note.
        * Right clicking will allow you to copy the id to the clipboard.  
      * Root: Clicking on this takes you to the root of the thread.
        * Right clicking will allow you to copy the id to the clipboard.
-   * The Back and Forward buttons move you chronologically through the history of articles that you have viewed.
+   * The Back and Forward buttons move you chronologically through the history of notes that you have viewed.
    * The Create button allows you to create and send a new message.
-   * The Reply button allows you to reply to the current message in the article window.
+   * The Reply button allows you to reply to the current message in the note window.
  * Encrypted Direct Messages
    * Any message that begins with `D @xxx` will be send as an encrypted direct message to user `xxx`.  
    * Direct messages are displayed in blue and have a 🚫 displayed in the header.
@@ -99,7 +99,7 @@
     * Then it will rename the old database to `prod-db-old` and the new one to `prod-db`
     * Then you can restart `more-speech` as usual. 
  * **Zaps**
-   * You can send a Lightning payment to the author of a note either by right clicking on the article in the article list or by selecting that article and then clicking on the authors name in the **Author:** field.  
+   * You can send a Lightning payment to the author of a note either by right clicking on the note in the note list or by selecting that note and then clicking on the authors name in the **Author:** field.  
      * This will bring up a dialog in which you can specify the number of sats to pay to that author, and a comment.
      * `more-speech` will negotiate with the user's wallet and an invoice dialog will pop up.
      * The invoice is in `lnurl` format and has been placed on the clipboard.
