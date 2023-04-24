@@ -1,8 +1,7 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
- * Implement `nostr:note1 bech32 references to article ids.
+ * allow 'trust' menu items in mentions.
  * Should PoW be done in a future so that the UI does not pause?
  * Implement NIP 65 Relay Metadata (kind 10002).
- * Hover over @ links and pop up information about the referent.  e.g. profile or content summary.
  * At startup, read in events from web of trust before reading in everything.  
  * Only load contacts at startup if there are no contacts already?
  * Use the backlog count to throttle the contact-list loading at startup.
@@ -46,6 +45,8 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * a permanent "trusted" tab, which contains all trusted users and cannot be modified or deleted.
 
 ## Done
+ * `24 Apr 2023` Hover over @ links and pop up information about the referent.  e.g. profile or content summary. (changed to click).
+ * `24 Apr 2023` Implement `nostr:note1 bech32 references to article ids (and the whole NIP-27 thing...).
  * `02 Mar 2023` when using @<hex id> it would be good to differentiate between users and events.  Right now they are considered to be users, and profiles are added for them.  We could tell if they were events by looking in the event map.  Then we'd use e tags instead of p tags for them.
  * `02 Mar 2023` 
     * Allow @npubs.
