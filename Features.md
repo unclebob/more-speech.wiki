@@ -89,7 +89,7 @@
    * Note Citings.
       * You can cite a different note by using `@<hex-id>` or `nostr:<hex-id>` or `nostr:<note1> (bech32 reference)`
         * using `@` will attach an `"e"` tag to the message so that users can query for relays for citings and receive your note.
-        * using `nostr:` will NOT attach `"e"` tags so that users will not receive your not when they query for citings.
+        * using `nostr:` will NOT attach `"e"` tags so that users will not receive your note when they query for citings.
         * In both cases the receiving client may represent the citing in a special color and link it to the cited note.
  * **Encrypted Direct Messages**
    * Any message that begins with `D @xxx` will be sent as an encrypted direct message to user `xxx`.  
