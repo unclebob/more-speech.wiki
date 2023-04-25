@@ -80,11 +80,17 @@
    * The Reply button allows you to reply to the current message in the note window.
  * **Message Content**
    * You can type regular text into a message.
-   * If you mention someone by prefixing their user name with `@`, as in `@unclebobmartin`, then the message will be tagged in such a way that the author will be able to discover it.  This is called "notification".
-     * Behind the scenes `more-speech` attaches a `"p"` tag to the message along with the authors id. (just in case you wanted to know).
-     * You can also use the form `@<hex-id>` and `@<npub...>` in case you don't know the authors username.
-   * If you mention someone by prefixing their user name or their `npub` with `nostr:`, as in `nostr:unclebobmartin` then the message will NOT be tagged as a notification.  
-     * You can achieve the same result by simply using their username or their `npub` or their `hex-id` as plain text without any adornment.  The difference is that the `nostr:` prefix alerts the receiving clients that this is an author mention, and the client can associate the mention with that user's profile and perhaps color it to look like a mention.
+   * Author Mentions.
+     * If you mention someone by prefixing their user name with `@`, as in `@unclebobmartin`, then the message will be tagged in such a way that the author will be able to discover it.  This is called "notification".
+       * Behind the scenes `more-speech` attaches a `"p"` tag to the message along with the authors id. (just in case you wanted to know).
+       * You can also use the form `@<hex-id>` and `@<npub(bech32 reference)>` in case you don't know the authors username.
+     * If you mention someone by prefixing their user name or their `npub` with `nostr:`, as in `nostr:unclebobmartin` then the message will NOT be tagged as a notification.  
+       * You can achieve the same result by simply using their username or their `npub` or their `hex-id` as plain text without any adornment.  The difference is that the `nostr:` prefix alerts the receiving clients that this is an author mention, and the client can associate the mention with that user's profile and perhaps color it to look like a mention.
+   * Note Citings.
+      * You can cite a different note by using `@<hex-id>` or `nostr:<hex-id>` or `nostr:<note1> (bech32 reference)`
+        * using `@` will attach an `"e"` tag to the message so that users can query for relays for citings and receive your note.
+        * using `nostr:` will NOT attach `"e"` tags so that users will not receive your not when they query for citings.
+        * In both cases the receiving client may represent the citing in a special color and link it to the cited note.
  * **Encrypted Direct Messages**
    * Any message that begins with `D @xxx` will be sent as an encrypted direct message to user `xxx`.  
    * Direct messages are displayed in blue and have a 🚫 displayed in the header.
