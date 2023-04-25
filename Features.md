@@ -52,7 +52,7 @@
         * A 64 digit hex number will match any note id, or any user id, anywhere in the note, including the citings.
         * A user name or pet name will match any text in the note and also the corresponding id including citings.  So if you search for `unclebobmartin` you will see all my note, and all notes that mention me.
         * A valid `npub` works as well as a 64 digit hex number.
- * The Note Window
+ * **The Note Window**
    * The fields in the note window can be hovered or clicked.
      * Author: Clicking brings up a menu
        * Copy <hex>, copies the hex id of the user to the clipboard.
@@ -78,13 +78,13 @@
    * The Back and Forward buttons move you chronologically through the history of notes that you have viewed.
    * The Create button allows you to create and send a new message.
    * The Reply button allows you to reply to the current message in the note window.
- * Message Content
+ * **Message Content**
    * You can type regular text into a message.
    * If you mention someone by prefixing their user name with @, as in @unclebobmartin, then the message will be tagged in such a way that the author will be able to discover it.  This is called "notification".
      * This is accomplished by attaching a "p" tag to the message along with the authors id.
      * You can also use the form @<hex-id> and @<npub...> in case you don't know the authors username.
    * If you mention someone by prefixing their user name or their npub with `nostr:`, as in `nostr:unclebobmartin` then the message will be tagged as a notification.  You can achieve the same result by simply using their username or their npub or their hex-id without any adornment.  The difference is that the `nostr:` prefix alerts the receiving clients that this is an author mention, and the client can associate the mention with that user's profile and perhaps color it to look like a mention.
- * Encrypted Direct Messages
+ * **Encrypted Direct Messages**
    * Any message that begins with `D @xxx` will be sent as an encrypted direct message to user `xxx`.  
    * Direct messages are displayed in blue and have a 🚫 displayed in the header.
      * a `->name` following the 🚫 indicates that you sent the DM to that name.
