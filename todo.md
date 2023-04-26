@@ -1,4 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+ * Implement Nip-11 to get Relay attributes.
  * allow 'trust' menu items in mentions.
  * Should PoW be done in a future so that the UI does not pause?
  * Implement NIP 65 Relay Metadata (kind 10002).
