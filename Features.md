@@ -15,6 +15,10 @@
      * `Untrust->` moves the trusted author selected in the left pane to the right pane.  The author is removed from your contacts and your web of trust.  The author is not removed from any tabs.
      * You can right click on any author to bring up a menu that will add that author to a tab, or show information about the author.
    * `Profile...`  Manage your profile.  Things like your name, picture, about-string, zap address, internet id, and your private key.
+   * `Tabs...` Manage your tabs (see below)
+     * The tabs at the top mirror the tabs in the main window.
+     * The "Selected" and "Blocked" areas show the items that are either selected or blocked.  
+     * Right clicking on an item brings up a menu that allows display or removal of the item.
  * The tabs at the top are filters.  
    * Each tab shows a different selection of messages.  
    * You can add/remove users and message threads from tabs by right clicking on notess.
