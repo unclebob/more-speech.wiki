@@ -1,5 +1,4 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
- * Implement Nip-11 to get Relay attributes.
  * allow 'trust' menu items in mentions.
  * Should PoW be done in a future so that the UI does not pause?
  * Implement NIP 65 Relay Metadata (kind 10002).
@@ -44,6 +43,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * a permanent "trusted" tab, which contains all trusted users and cannot be modified or deleted.
 
 ## Done
+ * `02 May 2023` Implement Nip-11 to get Relay attributes.
  * `30 Apr 2023` Implement un-trust.
  * `30 Apr 2023` Show list of trusted users.
  * `24 Apr 2023` Hover over @ links and pop up information about the referent.  e.g. profile or content summary. (changed to click).
