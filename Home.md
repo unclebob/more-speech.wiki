@@ -6,5 +6,5 @@
  * [[Features]]
  * [[To Do List|todo]]
  * [[Uncle Bob Q&A Sessions|uncle_bob_qa]]
- * [[Trouble Shooting|trouble_shooting]]
+ * [[Trouble Shooting and Hints|trouble_shooting]]
  
