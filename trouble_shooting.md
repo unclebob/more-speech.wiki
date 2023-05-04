@@ -3,5 +3,5 @@
     * This might have something to do with wayland.
     * Thanks Christian G. Warden.
 * I hate the fonts
-  * Try adding: _JAVA_OPTIONS='-Dawt.useSystemAAFontSettings=on -Dswing.aatext=true' to /etc/environment
+  * Try adding: `_JAVA_OPTIONS='-Dawt.useSystemAAFontSettings=on -Dswing.aatext=true'` to `/etc/environment`
   * Look at `private/user-configuration` and adjust the fonts in there.
