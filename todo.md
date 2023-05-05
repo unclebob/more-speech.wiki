@@ -1,4 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+ * NIP-19 TLVs
  * Password protect the private key.
  * allow 'trust' menu items in mentions.
  * Should PoW be done in a future so that the UI does not pause?
