@@ -1,5 +1,4 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
- * when reconstructing nostr:npub into a name, make sure to use the petname.
  * Create a "trusted" tab.
  * Put "Trust" button into the user Get Info dialog.  Allow pet name change.
  * NIP-19 TLVs
@@ -48,6 +47,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * a permanent "trusted" tab, which contains all trusted users and cannot be modified or deleted.
 
 ## Done
+ * `08 May 2023` when reconstructing nostr:npub into a name, make sure to use the petname.
  * `02 May 2023` Implement Nip-11 to get Relay attributes.
  * `30 Apr 2023` Implement un-trust.
  * `30 Apr 2023` Show list of trusted users.
