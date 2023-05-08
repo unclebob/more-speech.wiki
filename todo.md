@@ -1,4 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+ * Put "Trust" button into the user Get Info dialog.  Allow pet name change.
  * NIP-19 TLVs
  * Password protect the private key.
  * allow 'trust' menu items in mentions.
