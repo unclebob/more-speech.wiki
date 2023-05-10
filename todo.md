@@ -1,7 +1,7 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
  * Create a "trusted" tab.
  * Put "Trust" button into the user Get Info dialog.  Allow pet name change.
- * NIP-19 TLVs
+ * Figure out what to do with NIP-19 TLVs like nprofile, nrelay and naddr.  Also figure out what to do with the relays and other fields in nevent.
  * Password protect the private key.
  * allow 'trust' menu items in mentions.
  * Should PoW be done in a future so that the UI does not pause?
@@ -47,6 +47,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * a permanent "trusted" tab, which contains all trusted users and cannot be modified or deleted.
 
 ## Done
+ * `10 May 2023` NIP-19 TLVs for nevent.  A minimal implementation.
  * `08 May 2023` when reconstructing nostr:npub into a name, make sure to use the petname.
  * `02 May 2023` Implement Nip-11 to get Relay attributes.
  * `30 Apr 2023` Implement un-trust.
