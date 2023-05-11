@@ -1,4 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+ * Show citings and mentions in the article info panel.
  * Create a "trusted" tab.
  * Figure out what to do with NIP-19 TLVs like nprofile, nrelay and naddr.  Also figure out what to do with the relays and other fields in nevent.
  * Password protect the private key.
