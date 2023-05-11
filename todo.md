@@ -1,5 +1,6 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
- * Create "mention lists" and allow them to be used when sending events.  They add all the names to p tags in the event.
+ * Permanent event.  A tab named "Permanent" whose "selected" events will not be deleted from the database during a "compress".  
+ * Create "mention lists" and allow them to be used when sending events.  They add all the names to p tags in the event.  These could be "permanent" events that you can reply to.  
  * Show citings and mentions in the article info panel.
  * Create a "trusted" tab.
  * Figure out what to do with NIP-19 TLVs like nprofile, nrelay and naddr.  Also figure out what to do with the relays and other fields in nevent.
