@@ -123,5 +123,6 @@
      * Open your wallet, paste the invoice from the clipboard, and send the payment.
      * The user's wallet will receive the payment and send a receipt to `more-speech`.
      * The receipt will be logged in the event that you zapped.  The event will be marked with ❗ as described above.
+     * All zap receipts resulting from zaps you send, or zaps sent to you, are recorded in `private/zap.log`.  
 
   
