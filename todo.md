@@ -1,6 +1,6 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
  * Linkify things in the user profile window.
- * Hashtag/keyword filters in the tabs?
+ * Hashtag/keyword/regex filters in the tabs?
  * Permanent event.  A tab named "Permanent" whose "selected" events will not be deleted from the database during a "compress".  
  * Create "mention lists" and allow them to be used when sending events.  They add all the names to p tags in the event.  These could be "permanent" events that you can reply to.  
  * Show citings and mentions in the article info panel, and allow them to be individually removed.
