@@ -1,4 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+ * WalletConnect NIP-47
  * Linkify things in the user profile window.
  * Hashtag/keyword/regex filters in the tabs?
  * Permanent event.  A tab named "Permanent" whose "selected" events will not be deleted from the database during a "compress".  
