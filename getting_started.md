@@ -22,7 +22,7 @@ While you are waiting I recommend that you invoke the `Manage->Profile...` menu 
 
 Once you quit the app you will find several files in the `private` directory.  You may wish to edit some of them.
 
- * [[private/keys|private_keys]] Your personal profile.  This is better changed by using the `Manage->Profile...` menu.  But if you have trouble with that menu, you can make changes here.
+ * [[private/keys|private_keys]] Your personal profile.  **Don't touch!** This is managed using the `Manage->Profile...` menu.  The private key is encrypted with a password.  The default password is "password".
  * [[private/user-configuration|user_configuration]] Configuration variables allowing you to control more-speech behavior.
  * [[private/relays|private_relays]] The nostr relays you read from and write to.  This is better changed by using the `Manage->Relays...` menu.  But if you must you can make changes here.
  * [[private/tabs-list|private_tabs]] The tabs you want, and the filters they employ.  Many of the changes you may want to make to this file can be made by using the popup menus on articles or on the tabs themselves.  But if you must you can also edit things in this file. 
