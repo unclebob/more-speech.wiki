@@ -76,7 +76,9 @@
        * Clicking on the 👍🏻 and 👎🏻 buttons will send the appropriate reaction.
          * Then the buttons will disappear so that you don't send more than one reaction. 
      * Created at: The time that the event was created (not received).  
-     * Reply to: The id/name of the author of the note that this note is a reply to.  Clicking on the id/name will pop up a menu similar to the author menu.
+     * Reply & CC> The id/name of the author of the note that this note is a reply to.  
+       * Right clicking on the "Reply & CC>" label will show everyone mentioned in the note. (Even if it is not a reply)
+       * Clicking on the id/name will pop up a menu similar to the author menu.
      * Relays: Right clicking on this shows all the relays this note was received from. 
      * id: The id of the note.  Right clicking will allow you to copy that id to the clipboard.
      * Citing: Clicking on this takes you to the cited note.
@@ -86,6 +88,7 @@
    * The Back and Forward buttons move you chronologically through the history of notes that you have viewed.
    * The Create button allows you to create and send a new message.
    * The Reply button allows you to reply to the current message in the note window.
+     * The edit window will contain a CC list which you can edit.
  * **Message Content**
    * You can type regular text into a message.
    * Author Mentions.
