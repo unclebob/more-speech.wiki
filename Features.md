@@ -68,15 +68,15 @@
        * __Zap author...__ Send the author a Lightning payment (a zap!).
          * (See __Zaps__ below)
        * A ❗after the author's name indicates that you have sent a zap to the author.
-         * Hovering over the ❗ will show the details of all the zaps you have sent. 
+         * Right clicking the ❗ will show the details of all the zaps you have sent. 
      * Subject: The subject of the note, if any.
      * Reactions: The number of likes/dislikes.
-       * Hovering over the number will show the details of each reaction.
+       * Right Clicking the `Reactions>` label will show the details of each reaction.
        * Clicking on the 👍🏻 and 👎🏻 buttons will send the appropriate reaction.
          * Then the buttons will disappear so that you don't send more than one reaction. 
      * Created at: The time that the event was created (not received).  
      * Reply to: The id/name of the author of the note that this note is a reply to.  Clicking on the id/name will pop up a menu similar to the author menu.
-     * Relays: Hovering on this shows all the relays this note was received from. 
+     * Relays: Right clicking on this shows all the relays this note was received from. 
      * id: The id of the note.  Right clicking will allow you to copy that id to the clipboard.
      * Citing: Clicking on this takes you to the cited note.
        * Right clicking will allow you to copy the id to the clipboard.  
@@ -126,6 +126,17 @@
      * Open your wallet, paste the invoice from the clipboard, and send the payment.
      * The user's wallet will receive the payment and send a receipt to `more-speech`.
      * The receipt will be logged in the event that you zapped.  The event will be marked with ❗ as described above.
-     * All zap receipts resulting from zaps you send, or zaps sent to you, are recorded in `private/zap.log`.  
+     * All zap receipts resulting from zaps you send, or zaps sent to you, are recorded in `private/zap.log`.
+     * Auto Thanks -- If you receive a zap, you can automatically send thanks to the sender.
+       * Set `config/auto-thanks` to `:off` if you don't want to send an auto thanks.
+       * Set `config/auto-thanks` to `:note` if you want to send a public thanks.
+       * Set `config/auto-thanks` to `:dm` if you want to send a private thanks.
+       * Fortune cookie.  The auto thanks message can contain a fortune cookie if so desired.
+         * Set `confit/auto-thanks-fortune` to `:off` if no fortune is desired.
+         * Set `confit/auto-thanks-fortune` to `:normal` if a standard fortune is desired.
+         * Set `confit/auto-thanks-fortune` to `:markov` if a randomly assembled fortune is desired.
+         * Set `confit/auto-thanks-fortune` to `:insane` if a truly bizarre fortune is desired.
+
+
 
   
