@@ -33,7 +33,7 @@
      * Untrusted users are displayed with profile names that _they_ choose.
      * Trusted users have names that you choose for them.
      * users trusted by people you trust are displayed as "someUser<-trustedUser"
-     * You can trust a user by right clicking on an note that they wrote.
+     * You can trust a user by right clicking on a note that they wrote.
    * A 🚫 indicates a private direct message.  (See __Encrypted Direct Messages__ below).
    * A ❗indicates you have sent zaps to that author for that event.  (See __Zaps__ below.)
    * Click on an note to see the full text in the note window.
@@ -62,7 +62,8 @@
      * Author: Clicking brings up a menu
        * Copy <hex>, copies the hex id of the user to the clipboard.
        * Copy <npub...>, copies the `npub` format of the user's id to the clipboard.
-       * Get Info..., brings up a window with the user's profile.
+       * Get Info..., brings up a window with the author's profile.
+         * This window has a button on the top that allows you to trust this author.
        * __Zap author...__ Send the author a Lightning payment (a zap!).
          * (See __Zaps__ below)
        * A ❗after the author's name indicates that you have sent a zap to the author.
