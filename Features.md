@@ -5,6 +5,7 @@
       * `:read-trusted` Read every message from that relay that was authored by, or mentions, you or an author that you trust.
       * `:read-web-of-trust` Read every message from that relay that was authored by, or mentioned by you, an author that you trust, or an author trusted by an author that you trust.  The web is limited to about a thousand authors.
       * Write {`true` or `false`} depending on whether you want messages to be written to that relay or not.
+      * A √ mark means the relay is connected. A X means the relay is not connected.  A $ means that the relay requires a fee to be used.
    * `Stats...`  See the current real-time statistics, including the backlog, and the number of messages.
    * `Users...` Brings up a dialog with two scrolling panes, two buttons, and two radio buttons.  _(This may take a moment, so be patient.)_
      * The pane on the left lists all your trusted authors.
