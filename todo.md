@@ -1,4 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+ * Back doesn't work properly if you click on a nostr:note reference.  It doesn't push the current on the back stack.
  * Show citings in the article info panel and denote them as nostr:nevents in the header of the reply.
  * Hard Blocking
  * WalletConnect NIP-47
