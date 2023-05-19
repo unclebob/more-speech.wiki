@@ -1,4 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+ * Allow lud06
  * Show citings in the article info panel and denote them as nostr:nevents in the header of the reply.
  * Hard Blocking
  * WalletConnect NIP-47
