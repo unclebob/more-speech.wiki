@@ -1,5 +1,4 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
- * Allow lud06
  * Show citings in the article info panel and denote them as nostr:nevents in the header of the reply.
  * Hard Blocking
  * WalletConnect NIP-47
@@ -53,6 +52,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * a permanent "trusted" tab, which contains all trusted users and cannot be modified or deleted.
 
 ## Done
+ * `19 May 2023` Allow lud06 zaps.
  * `18 May 2023` Show mentions in the article info panel, and allow them to be individually removed from replies.
  * `12 May 2023` Password protect the private key.
  * `10 May 2023` Put "Trust" button into the user Get Info dialog.  Allow pet name change.
