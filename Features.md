@@ -18,6 +18,7 @@
      * You can right click on any author to bring up a menu that will add that author to a tab, or show information about the author.
    * `Profile...`  Manage your profile.  Things like your name, picture, about-string, zap address, internet id, and your private key.
      * This is where you can change the password that protects your private key.  The default is "password".
+     * At the bottom is the Wallet Connect button.  You can use that to add Nip-47 Nostr Wallet Connect to your profile.  It will be password protected in the same way as your private key.
    * `Tabs...` Manage your tabs (see below)
      * The tabs at the top mirror the tabs in the main window.
      * The "Selected" and "Blocked" areas show the items that are either selected or blocked.  
@@ -125,9 +126,11 @@
  * **Zaps**
    * You can send a Lightning payment to the author of a note either by right clicking on the note in the note list or by selecting that note and then clicking on the authors name in the **Author:** field.  
      * This will bring up a dialog in which you can specify the number of sats to pay to that author, and a comment.
-     * `more-speech` will negotiate with the user's wallet and an invoice dialog will pop up.
-     * The invoice is in `lnurl` format and has been placed on the clipboard.
-     * Open your wallet, paste the invoice from the clipboard, and send the payment.
+       * If you have specified a NIP-47 Wallet Connect in your profile, then you are done.  The payment will be made.
+       * Otherwise
+         * `more-speech` will negotiate with the user's wallet and an invoice dialog will pop up.
+         * The invoice is in `lnurl` format and has been placed on the clipboard.
+         * Open your wallet, paste the invoice from the clipboard, and send the payment.
      * The user's wallet will receive the payment and send a receipt to `more-speech`.
      * The receipt will be logged in the event that you zapped.  The event will be marked with ❗ as described above.
      * All zap receipts resulting from zaps you send, or zaps sent to you, are recorded in `private/zap.log`.
