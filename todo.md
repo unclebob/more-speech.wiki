@@ -2,7 +2,6 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * Back doesn't work properly if you click on a nostr:note reference.  It doesn't push the current on the back stack.
  * Show citings in the article info panel and denote them as nostr:nevents in the header of the reply.
  * Hard Blocking
- * WalletConnect NIP-47
  * Linkify things in the user profile window.
  * Hashtag/keyword/regex filters in the tabs?
  * Permanent event.  A tab named "Permanent" whose "selected" events will not be deleted from the database during a "compress".  
@@ -53,6 +52,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * a permanent "trusted" tab, which contains all trusted users and cannot be modified or deleted.
 
 ## Done
+ * `23 May 2023` WalletConnect NIP-47
  * `19 May 2023` Allow lud06 zaps.
  * `18 May 2023` Show mentions in the article info panel, and allow them to be individually removed from replies.
  * `12 May 2023` Password protect the private key.
