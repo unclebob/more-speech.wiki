@@ -18,7 +18,7 @@
      * You can right click on any author to bring up a menu that will add that author to a tab, or show information about the author.
    * `Profile...`  Manage your profile.  Things like your name, picture, about-string, zap address, internet id, and your private key.
      * This is where you can change the password that protects your private key.  The default is "password".
-     * At the bottom is the Wallet Connect button.  You can use that to add Nip-47 Nostr Wallet Connect to your profile.  It will be password protected in the same way as your private key.
+     * At the bottom is the `Wallet Connect` button.  You can use that to add Nip-47 Nostr Wallet Connect to your profile.  It will be password protected in the same way as your private key.
    * `Tabs...` Manage your tabs (see below)
      * The tabs at the top mirror the tabs in the main window.
      * The "Selected" and "Blocked" areas show the items that are either selected or blocked.  
