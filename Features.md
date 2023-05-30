@@ -23,10 +23,11 @@
      * The tabs at the top mirror the tabs in the main window.
      * The "Selected" and "Blocked" areas show the items that are either selected or blocked.  
      * Right clicking on an item brings up a menu that allows display or removal of the item.
+     * Entering a regular expression into the `pattern selection` field and hitting return will add that expression as a filter for that tab.
  * The tabs at the top are filters.  
    * Each tab shows a different selection of messages.  
    * You can add/remove users and message threads from tabs by right clicking on notess.
-   *  You can also rename and delete tabs by right clicking on the tabs themselves.
+   *  You can also rename, delete, and add selection patterns to tabs by right clicking on the tabs themselves.
  * The scrolling list of notes within the selected tab display authors, dates, and subjects.
    * Folder icons indicate that the note is part of a reply thread.
      * Click on the folder to see the previous note in the thread.
