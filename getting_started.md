@@ -12,7 +12,7 @@ https://www.dropbox.com/s/cpybfjjnfr548ti/more-speech-0.1.0-SNAPSHOT-standalone.
 
 ## Setup
 To run the application.  
- * If you cloned the repository, and you can do that with `lein run`. 
+ * If you cloned the repository, you can do that with `lein run`. 
  * If you downloaded the jar file type `java -jar more-speech-0.1.0-SNAPSHOT-standalone.jar`
 
 The first time you run the application it will do **most** of the setup for you.  The main window will pop up, and if you click the `all` tab you'll see some messages begin to fill in.  `More-speech` has generated a private and public key for you, and given you a temporary user name.  `More-speech` has also given you two tabs.  The 'all' tab displays all the messages it is receiving on the connected relays.  The 'follow' tab  follows _me_ (`unclebobmartin`) and will show every message that I post, and every message that others post that reference me.  (e.g. replies to my messages).  You'll be able to add more people to this tab using the popup menus on articles.   
