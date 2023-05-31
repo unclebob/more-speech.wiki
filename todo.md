@@ -1,4 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+ * Kind specific relays like purplepag.es
  * Clicking on a selected article does not put the article into the article window.
  * User Profile should have a way to add the user to a tab (or new tab).  
  * Back doesn't work properly if you click on a nostr:note reference.  It doesn't push the current on the back stack.
