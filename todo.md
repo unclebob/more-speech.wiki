@@ -1,4 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+ * Expand the tab filters so that users can be included for being authors, replied to, or simply mentioned.  
  * add X (clear) button for the `find` field above the article list.
  * In 'get info' for a user, show list of their trusted users.
  * In 'users window' allow untrusting of a batch of users by shift-click or command-click.  
