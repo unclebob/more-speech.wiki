@@ -1,4 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+ * In 'get info' for a user, show list of their trusted users.
  * In 'users window' allow untrusting of a batch of users by shift-click or command-click.  
  * Kind specific relays like purplepag.es
  * Clicking on a selected article does not put the article into the article window.
