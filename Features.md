@@ -144,7 +144,7 @@
          * Set `confit/auto-thanks-fortune` to `:markov` if a randomly assembled fortune is desired.
          * Set `confit/auto-thanks-fortune` to `:insane` if a truly bizarre fortune is desired.
    * **Auto-Zap**
-     * Apple does not allow apps, like Damus, to send zaps.  We can work around this with the **Auto-Zap**
+     * Apple does not allow apps, like Damus, to send zaps.  We can work around this with **Auto-Zap**
      * With more-speech running on your labtop or desktop somewhere in the world...
        * Logged in as you.
        * and with a valid wallet connect in the profile.
