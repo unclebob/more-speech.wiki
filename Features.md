@@ -143,6 +143,16 @@
          * Set `confit/auto-thanks-fortune` to `:normal` if a standard fortune is desired.
          * Set `confit/auto-thanks-fortune` to `:markov` if a randomly assembled fortune is desired.
          * Set `confit/auto-thanks-fortune` to `:insane` if a truly bizarre fortune is desired.
+   * **Auto-Zap**
+     * Apple does not allow apps, like Damus, to send zaps.  We can work around this with the **Auto-Zap**
+     * With more-speech running on your labtop or desktop somewhere in the world...
+       * Logged in as you.
+       * and with a valid wallet connect in the profile.
+     * From Damus (or any other nostr client)
+       * Log in as you.
+       * Send yourself a DM with the following format "zap 100->unclebobmartin Hi Bob."
+         * Replacing 100 and unclebobmartin and "Hi Bob." with the amount, recipient, and comment.
+       * That's it.  The more-speech app running on your laptop or desktop will receive that message and send your zap for you.  
 
 
 
