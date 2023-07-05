@@ -1,6 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
  * Expand the tab filters so that users can be included for being authors, replied to, or simply mentioned.  
- * In 'get info' for a user, show list of their trusted users.
  * In 'users window' allow untrusting of a batch of users by shift-click or command-click.  
  * Kind specific relays like purplepag.es
  * Clicking on a selected article does not put the article into the article window.
@@ -58,7 +57,8 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * a permanent "trusted" tab, which contains all trusted users and cannot be modified or deleted.
 
 ## Done
- * `29 June 2023` add X (clear) button for the `find` field above the article list.
+ * `05 Jul 2023` In 'get info' for a user, show list of their trusted users.
+ * `29 Jun 2023` add X (clear) button for the `find` field above the article list.
  * `23 May 2023` WalletConnect NIP-47
  * `19 May 2023` Allow lud06 zaps.
  * `18 May 2023` Show mentions in the article info panel, and allow them to be individually removed from replies.
