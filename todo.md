@@ -1,7 +1,6 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
  * Expand the tab filters so that users can be included for being authors, replied to, or simply mentioned.  
  * Kind specific relays like purplepag.es
- * Clicking on a selected article does not put the article into the article window.
  * Back doesn't work properly if you click on a nostr:note reference.  It doesn't push the current on the back stack.
  * Show citings in the article info panel and denote them as nostr:nevents in the header of the reply.
  * Hard Blocking
@@ -55,6 +54,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * a permanent "trusted" tab, which contains all trusted users and cannot be modified or deleted.
 
 ## Done
+ * `07 Jul 2023` Clicking on a selected article does not put the article into the article window.
  * `06 Jul 2023` In 'users window' allow untrusting of a batch of users by shift-click or command-click.  
  * `05 Jul 2023` In 'get info' for a user, show list of their trusted users.
  * `29 Jun 2023` add X (clear) button for the `find` field above the article list.
