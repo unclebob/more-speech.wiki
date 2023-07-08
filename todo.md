@@ -1,4 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+ * When adding a note to a tab, fetch and add all the notes that currently exist in the thread. 
  * Expand the tab filters so that users can be included for being authors, replied to, or simply mentioned.  
  * Kind specific relays like purplepag.es
  * Back doesn't work properly if you click on a nostr:note reference.  It doesn't push the current on the back stack.
