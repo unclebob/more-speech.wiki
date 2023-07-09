@@ -1,5 +1,4 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
- * Add the undo manager to the text window for creating notes.
  * When adding a note to a tab, fetch and add all the notes that currently exist in the thread. 
  * Expand the tab filters so that users can be included for being authors, replied to, or simply mentioned.  
  * Kind specific relays like purplepag.es
@@ -56,6 +55,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * a permanent "trusted" tab, which contains all trusted users and cannot be modified or deleted.
 
 ## Done
+ * `08 Jul 2023` Add the undo manager to the text window for creating notes.
  * `07 Jul 2023` Clicking on a selected article does not put the article into the article window.
  * `06 Jul 2023` In 'users window' allow untrusting of a batch of users by shift-click or command-click.  
  * `05 Jul 2023` In 'get info' for a user, show list of their trusted users.
