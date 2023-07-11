@@ -1,4 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
+ * Write the tabs file out whenever a new tab is changed.
  * When adding a note to a tab, fetch and add all the notes that currently exist in the thread. 
  * Expand the tab filters so that users can be included for being authors, replied to, or simply mentioned.  
  * Kind specific relays like purplepag.es
