@@ -1,5 +1,5 @@
 This is a list of stories that I'd like to see implemented in `more-speech`.  Feel free post issues recommending others.
- * If there are many replies the >replies menu should scroll or become a scrolling listbox.
+ * If there are too many replies to fit in the >replies menu, then add a "More..." menu that pops up a scrolling listbox.
  * When adding a note to a tab, fetch and add all the notes that currently exist in the thread. 
  * Expand the tab filters so that users can be included for being authors, replied to, or simply mentioned.  
  * Kind specific relays like purplepag.es
