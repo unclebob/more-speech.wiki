@@ -10,7 +10,6 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * Hashtag/keyword/regex filters in the tabs?
  * Permanent event.  A tab named "Permanent" whose "selected" events will not be deleted from the database during a "compress".  
  * Create "mention lists" and allow them to be used when sending events.  They add all the names to p tags in the event.  These could be "permanent" events that you can reply to.  
- * Create a "trusted" tab.
  * Figure out what to do with NIP-19 TLVs like nprofile, nrelay and naddr.  Also figure out what to do with the relays and other fields in nevent.
  * allow 'trust' menu items in mentions.
  * Should PoW be done in a future so that the UI does not pause?
@@ -56,6 +55,7 @@ This is a list of stories that I'd like to see implemented in `more-speech`.  Fe
  * a permanent "trusted" tab, which contains all trusted users and cannot be modified or deleted.
 
 ## Done
+ * `14 Jul 2023` Create a "trusted" tab.
  * `11 Jul 2023` Write the tabs file out whenever a new tab is changed.
  * `08 Jul 2023` Add the undo manager to the text window for creating notes.
  * `07 Jul 2023` Clicking on a selected article does not put the article into the article window.
