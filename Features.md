@@ -25,6 +25,9 @@
      * Right clicking on an item brings up a menu that allows display or removal of the item.
      * Entering a regular expression into the `pattern selection` field and hitting return will add that expression as a filter for that tab.
  * The tabs at the top are filters.  
+   * There are two permanent Tabs
+     * The `all` tab contains a list of every note recently received on any relay.  It is literally _all_ the notes.
+     * The `trusted` tab contains a list of every note authored by someone you have explicitly trusted.  
    * Each tab shows a different selection of messages.  
    * You can add/remove users and message threads from tabs by right clicking on notess.
    *  You can also rename, delete, and add selection patterns to tabs by right clicking on the tabs themselves.
